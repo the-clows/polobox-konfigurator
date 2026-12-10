@@ -35,6 +35,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ f
               <li><Link href="/pruefung/konfigurator">Online-Tool öffnen</Link> – der Konfigurator im Browser</li>
               <li><strong>Webapp:</strong> das Online-Tool am Handy öffnen und „Zum Home-Bildschirm“ wählen; die App startet dann direkt im Konfigurator</li>
               <li><Link href="/pruefung/sales-desk">Sales-Desk herunterladen</Link> – Windows-Installer der PC-Anwendung</li>
+              <li><a href="https://github.com/the-clows/polobox-konfigurator/blob/main/PRUEFUNG.md" rel="noreferrer">Prüfleitfaden</a> – im GitHub-Repository (Zugang über die GitHub-Einladung)</li>
             </ul>
           </>
         ) : (

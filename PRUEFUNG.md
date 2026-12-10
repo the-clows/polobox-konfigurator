@@ -14,7 +14,7 @@ Prototyp, kein freigegebenes Produkt. Das Repository enthält ausschließlich de
 | Gemeinsamer Konfigurator und Fachlogik | `packages/polobox-ui`, `packages/domain` | im Code |
 | Sortiment und Preisliste 2027 | `data/polobox` | im Code (vertraulich) |
 
-Lesezugang zum Repository und Prüfzugang gelten bis einschließlich **10.01.2027**, eine Verlängerung ist auf Anfrage
+Der Zugang zum Repository (GitHub-Einladung) und der Prüfzugang gelten bis einschließlich **10.01.2027**, eine Verlängerung ist auf Anfrage
 möglich. Das Kennwort wird getrennt von diesem Leitfaden übermittelt.
 
 ## Architektur
