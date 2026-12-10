@@ -1,0 +1,139 @@
+/* POLO-BOX Konfigurator: Wandansicht, Popup, Liste, Stückliste – gemeinsam für Web-App und PC-Anwendung.
+   Setzt @poloplast/ui voraus (tokens.css, components.css, werkzeuge.css). */
+.pbw-ansichten { display: flex; flex-direction: column; gap: 16px; }
+.pbw-umschalter { display: inline-flex; align-self: flex-start; padding: 4px; gap: 4px; background: var(--color-surface-muted); border-radius: calc(var(--cut) + 4px); }
+.pbw-tab { min-height: 40px; padding: 0 16px; border: 0; border-radius: var(--cut); background: transparent; color: var(--color-text-muted); font: inherit; font-weight: 600; cursor: pointer; }
+.pbw-tab[aria-pressed="true"] { background: var(--color-surface); color: var(--color-action); box-shadow: 0 1px 3px rgb(0 0 0 / 0.12); }
+.pbw-tab:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+
+.pbw { display: flex; flex-direction: column; gap: 16px; }
+.pbw-vorgabe { display: flex; flex-wrap: wrap; gap: 16px 32px; padding: 16px; align-items: flex-start; }
+.pbw-vorgabe-hinweis { flex-basis: 100%; margin: 0; }
+.pbw-buehne { position: relative; }
+.pbw-scroller { overflow-x: auto; border-radius: var(--card-radius); border: 1px solid var(--color-border); background: var(--color-surface); }
+.pbw-svg { display: block; width: 100%; height: auto; }
+.pbw-element-chips { display: none; }
+.pbw-element-chip { min-height: 40px; padding: 0 12px; border: 1px solid var(--color-border); border-radius: var(--cut); background: var(--color-surface); color: var(--color-text); font: inherit; font-size: var(--text-sm); cursor: pointer; }
+.pbw-element-chip[aria-pressed="true"] { background: var(--color-action); border-color: var(--color-action); color: var(--color-action-text); }
+.pbw-element-chip:disabled { opacity: 0.45; cursor: default; }
+.pbw-buehne:not([data-bereit]) .pbw-svg { opacity: 0.55; }
+
+.pbw-wand { fill: var(--color-surface-muted); }
+.pbw-fuge { fill: none; stroke: var(--color-border); stroke-width: 1; }
+.pbw-fassade { fill: var(--color-surface); stroke: var(--color-border); stroke-dasharray: 6 6; }
+.pbw-boden { stroke: var(--color-text-muted); stroke-width: 3; }
+.pbw-label { fill: var(--color-text-muted); font-size: 18px; font-weight: 600; }
+.pbw-label-klein { font-size: 14px; font-weight: 500; }
+.pbw-obj { fill: var(--color-surface); stroke: var(--color-text); stroke-width: 2.5; stroke-linejoin: round; }
+.pbw-linie { fill: none; stroke: var(--color-text-muted); stroke-width: 2; }
+.pbw-linie-flaeche { fill: var(--color-border); }
+.pbw-akzent { fill: none; stroke: var(--color-text); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.pbw-glas { fill: var(--color-action-soft); stroke: var(--color-action); stroke-width: 1.5; }
+.pbw-spiegel { fill: var(--color-action-soft); stroke: var(--color-text-muted); stroke-width: 2; }
+.pbw-tropfen { stroke: var(--color-action); stroke-width: 2.5; stroke-linecap: round; }
+.pbw-box { fill: var(--color-action); stroke: var(--color-surface); stroke-width: 2; }
+.pbw-sonstige { fill: var(--color-surface); stroke: var(--color-action); stroke-width: 2.5; stroke-dasharray: 8 6; }
+.pbw-fragezeichen { fill: var(--color-action); font-size: 44px; font-weight: 700; }
+
+.pbw-el { cursor: pointer; outline: none; }
+.pbw-hit { fill: transparent; stroke: transparent; stroke-width: 3; transition: fill .15s, stroke .15s; }
+.pbw-buehne[data-bereit] .pbw-el:not([aria-disabled]):hover .pbw-hit { fill: var(--color-action-soft); }
+.pbw-el:focus-visible .pbw-hit { stroke: var(--color-focus); }
+.pbw-el[data-aktiv] .pbw-hit { fill: var(--color-action-soft); stroke: var(--color-action); }
+.pbw-el-gruppe[data-aktiv] .pbw-label { fill: var(--color-action); }
+.pbw-el-gruppe .pbw-label { cursor: pointer; }
+.pbw-el-gruppe[data-leer] { opacity: 0.35; }
+.pbw-el[aria-disabled] { cursor: default; }
+
+/* Popup: am Desktop neben dem Element, mobil als Blatt von unten */
+.pbw-popup { background: var(--color-surface); position: absolute; top: 12px; z-index: 15; width: min(380px, 90%); max-height: min(78vh, 640px); overflow: auto;
+  display: flex; flex-direction: column; gap: 12px; padding: 16px; box-shadow: 0 12px 32px rgb(0 0 0 / 0.18); outline: none; }
+.pbw-popup-kopf { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.pbw-popup-kopf h2 { margin: 0; font-size: 1.125rem; }
+.pbw-popup-kopf p, .pbw-popup-hinweis { margin: 0; }
+.pbw-zu { width: 40px; height: 40px; font-size: 1.5rem; line-height: 1; flex: none; }
+.pbw-pfad { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.pbw-pfad li { display: grid; grid-template-columns: minmax(0, 9em) minmax(0, 1fr) auto; overflow-wrap: anywhere; gap: 8px; align-items: baseline; padding: 6px 0; border-bottom: 1px solid var(--color-border); font-size: var(--text-sm); }
+.pbw-schritt { border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.pbw-schritt legend { font-weight: 600; margin-bottom: 8px; padding: 0; }
+.pbw-optionen { display: flex; flex-direction: column; gap: 6px; }
+.pbw-option { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 44px; padding: 8px 14px; text-align: left;
+  border: 1px solid var(--color-border); border-radius: var(--cut); background: var(--color-surface); color: var(--color-text); font: inherit; cursor: pointer; }
+.pbw-option:hover { border-color: var(--color-action); background: var(--color-action-soft); }
+.pbw-option:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.pbw-ergebnis { display: flex; flex-direction: column; gap: 10px; }
+.pbw-ergebnis .ui-button { align-self: flex-start; }
+.pbw-projekt summary { cursor: pointer; color: var(--color-action); font-weight: 600; min-height: 32px; }
+.pbw-projekt .wz-projekt h3 { display: none; }
+
+.pbw-liste { padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+.pbw-dropdown { min-width: min(100%, 260px); }
+.pbw-liste-kopf { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.pbw-liste-kopf h2 { margin: 0; }
+.pbw-bauvorhaben { max-width: 420px; }
+.pbw-posten { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.pbw-posten li { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 8px 16px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--color-border); }
+.pbw-posten-text { display: grid; grid-template-columns: minmax(0, 10em) minmax(0, 1fr); gap: 12px; align-items: baseline; font-size: var(--text-sm); }
+.pbw-menge .ui-input { width: 4.2em; }
+.pbw-liste-aktionen { display: flex; gap: 8px 20px; flex-wrap: wrap; align-items: center; }
+.pbw-preise-option { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; white-space: nowrap; cursor: not-allowed; color: var(--color-text-muted); }
+.pbw-preise-option input { width: 18px; height: 18px; margin: 0; }
+.pbw-liste-el { font-weight: 600; }
+
+@media (max-width: 899px) {
+  .pbw-svg { min-width: 1000px; }
+  .pbw-element-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .pbw-popup { position: fixed; left: 8px !important; right: 8px !important; top: auto; bottom: calc(8px + env(safe-area-inset-bottom)); width: auto; max-height: 72vh; z-index: 40; }
+  .pbw-posten li { grid-template-columns: minmax(0, 1fr) auto; }
+  .pbw-posten-text { grid-column: 1 / -1; grid-template-columns: 1fr; gap: 2px; }
+}
+.pbw-zubehoer { border: 1px solid var(--color-border); border-radius: var(--cut); margin: 0; padding: 8px 12px 10px; display: flex; flex-direction: column; gap: 6px; }
+.pbw-zubehoer legend { font-weight: 600; font-size: var(--text-sm); padding: 0 4px; }
+.pbw-zubehoer-zeile { display: flex; gap: 10px; align-items: flex-start; min-height: 32px; cursor: pointer; font-size: var(--text-sm); }
+.pbw-zubehoer-zeile input { margin-top: 3px; accent-color: var(--color-action); width: 18px; height: 18px; flex: none; }
+/* Matchcode immer einzeilig (längster: 26 Zeichen) */
+.pbw-matchcode { font-size: 1.125rem; white-space: nowrap; overflow-wrap: normal; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.wz-kennwert-wert { overflow-wrap: anywhere; }
+/* Matchcode mit Zwischenablage-Knopf */
+.pbw-kopieren { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; min-width: 0; }
+.pbw-kopieren-knopf { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; flex: none; padding: 0;
+  border: 1px solid transparent; border-radius: var(--cut); background: transparent; color: var(--color-action); cursor: pointer; }
+.pbw-kopieren-knopf:hover { background: var(--color-action-soft); border-color: var(--color-border); }
+.pbw-kopieren-knopf:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 1px; }
+.pbw-kopieren-knopf svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.pbw-kopieren-knopf[data-status="ok"] { color: var(--status-success); }
+.pbw-kopieren-status { font-size: var(--text-sm); color: var(--color-text-muted); }
+.pbw-kopieren-status:empty { display: none; }
+.pbw-display { fill: #16232d; stroke: var(--color-text); stroke-width: 1.5; }
+.pbw-seg { fill: #6fe3a1; }
+.pbw-seg-aus { fill: rgb(111 227 161 / 0.12); }
+.pbw-schnee path { fill: none; stroke: var(--color-action); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+/* Vorgaben Rohrsystem + Bauweise: am Desktop nebeneinander, rot umrandet solange nicht gewählt */
+.pbw-vorgaben { display: grid; gap: 12px 16px; grid-template-columns: 1fr; }
+@media (min-width: 900px) { .pbw-vorgaben { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.pbw-vorgaben .ui-select[data-pflicht] { border-color: var(--status-danger); box-shadow: 0 0 0 1px var(--status-danger); }
+.pbw-fuge-kraeftig { fill: none; stroke: var(--color-text-muted); stroke-width: 1.5; stroke-opacity: 0.6; }
+.pbw-popup-achtung { border-left: 3px solid var(--status-warning); background: var(--status-warning-soft); padding: 6px 10px; border-radius: 0; }
+.pbw-bauweise { align-self: flex-start; }
+.pbw-bauweise .pbw-tab { min-height: 42px; }
+.pbw-umschalter.pbw-bauweise[data-pflicht] { box-shadow: 0 0 0 2px var(--status-danger); }
+/* POLO-BOX Liste: schmale Auswahl, breiteres Ergebnis */
+@media (min-width: 960px) { .wz.pbx-liste { grid-template-columns: minmax(260px, 320px) minmax(0, 1fr); } }
+
+/* Bruttopreise in der Stückliste (nur wenn der Host sie anzeigt, z. B. PC-Anwendung) */
+.pbw-posten[data-preise] li { grid-template-columns: minmax(0, 1fr) auto auto auto; }
+.pbw-preis { display: flex; flex-direction: column; align-items: flex-end; min-width: 7.5em; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pbw-summe { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; padding: 10px 12px; border-radius: var(--cut); background: var(--color-action-soft); }
+.pbw-summe-wert { font-size: 1.375rem; font-weight: 700; color: var(--color-brand); font-variant-numeric: tabular-nums; }
+@media (max-width: 899px) {
+  .pbw-posten[data-preise] li { grid-template-columns: minmax(0, 1fr) auto; }
+  .pbw-posten[data-preise] .pbw-preis { grid-column: 1 / -1; flex-direction: row; justify-content: flex-start; gap: 8px; align-items: baseline; }
+}
+
+/* Auswahl als fester Bereich rechts der Wand (Host: popupLage „seite“, z. B. PC-Anwendung); Wand passt sich der Höhe an */
+.pbw-buehne[data-seite] { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 14px; height: 100%; min-height: 0; }
+.pbw-buehne[data-seite] .pbw-scroller { min-height: 0; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.pbw-buehne[data-seite] .pbw-svg { width: 100%; height: 100%; min-width: 0; }
+.pbw-buehne[data-seite] .pbw-element-chips { display: none; }
+.pbw-popup.pbw-popup-seite { position: static; width: auto; max-height: none; min-height: 0; overflow: auto; box-shadow: none; border: 2px solid var(--color-action); }
+.pbw-popup-leer { justify-content: center; align-items: center; text-align: center; color: var(--color-text-muted); border-style: dashed !important; border-color: var(--color-border) !important; }

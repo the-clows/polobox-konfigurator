@@ -1,0 +1,23 @@
+{
+  "name": "@poloplast/domain",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/werkzeuge/index.ts",
+  "types": "./src/werkzeuge/index.ts",
+  "exports": {
+    ".": "./src/werkzeuge/index.ts",
+    "./werkzeuge": "./src/werkzeuge/index.ts",
+    "./polobox-preise": "./src/werkzeuge/polobox-preise.ts",
+    "./polobox-sortiment": "./src/werkzeuge/polobox-sortiment.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.8.0",
+    "vitest": "^3.2.0"
+  }
+}

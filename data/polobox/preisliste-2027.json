@@ -1,0 +1,3787 @@
+{
+ "quelle": "POLO-BOX Preisliste Österreich, gültig ab 01.01.2027 (unverbindliche Preisempfehlung, Preise nicht anzeigen)",
+ "grundboxen": [
+  {
+   "basis": "AS12GRMEK",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 161.5,
+    "18-20": 167.1
+   },
+   "titel": "Mauerwerk Absperrventil 1/2\", Kaltwasser GROHE",
+   "anhang": ""
+  },
+  {
+   "basis": "AS12GRMEKEW",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 177.6,
+    "18-20": 183.7
+   },
+   "titel": "Mauerwerk Absperrventil 1/2\", Kalt- und Warmwasser GROHE",
+   "anhang": ""
+  },
+  {
+   "basis": "AS12GRTEK",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 169.9,
+    "18-20": 175.8
+   },
+   "titel": "Trockenbau Absperrventil 1/2\", Kaltwasser GROHE",
+   "anhang": ""
+  },
+  {
+   "basis": "AS12GRTEKEW",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 186.8,
+    "18-20": 193.3
+   },
+   "titel": "Trockenbau Absperrventil 1/2\", Kalt- und Warmwasser GROHE",
+   "anhang": ""
+  },
+  {
+   "basis": "AS12KLMEK",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 165.9,
+    "18-20": 171.6
+   },
+   "titel": "Mauerwerk Absperrventil 1/2\", Kaltwasser Kludi",
+   "anhang": ""
+  },
+  {
+   "basis": "AS12KLMEKEW",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 188.9,
+    "18-20": 195.4
+   },
+   "titel": "Mauerwerk Absperrventil 1/2\", Kalt- und Warmwasser Kludi",
+   "anhang": ""
+  },
+  {
+   "basis": "AS12KLTEK",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 174.5,
+    "18-20": 180.6
+   },
+   "titel": "Trockenbau Absperrventil 1/2\", Kaltwasser Kludi",
+   "anhang": ""
+  },
+  {
+   "basis": "AS12KLTEKEW",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 198.7,
+    "18-20": 205.6
+   },
+   "titel": "Trockenbau Absperrventil 1/2\", Kalt- und Warmwasser Kludi",
+   "anhang": ""
+  },
+  {
+   "basis": "ASWZ12GRISTATEK",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "ohne",
+   "preise": {
+    "-": 159.8
+   },
+   "titel": "Trockenbau Absperrventil mit Wasserzähler 1/2\", Kaltwasser GROHE Ista",
+   "anhang": "",
+   "neu": true
+  },
+  {
+   "basis": "ASWZ12GRISTATEKEW",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "ohne",
+   "preise": {
+    "-": 209.6
+   },
+   "titel": "Trockenbau Absperrventil mit Wasserzähler 1/2\", Kalt- und Warmwasser GROHE Ista",
+   "anhang": "",
+   "neu": true
+  },
+  {
+   "basis": "ASWZ12GRTECHTEK",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "ohne",
+   "preise": {
+    "-": 159.8
+   },
+   "titel": "Trockenbau Absperrventil mit Wasserzähler 1/2\", Kaltwasser GROHE Techem",
+   "anhang": "",
+   "neu": true
+  },
+  {
+   "basis": "ASWZ12GRTECHTEKEW",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "ohne",
+   "preise": {
+    "-": 209.6
+   },
+   "titel": "Trockenbau Absperrventil mit Wasserzähler 1/2\", Kalt- und Warmwasser GROHE Techem",
+   "anhang": "",
+   "neu": true
+  },
+  {
+   "basis": "ASWZ12KLISTATEK",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "ohne",
+   "preise": {
+    "-": 159.8
+   },
+   "titel": "Trockenbau Absperrventil mit Wasserzähler 1/2\", Kaltwasser Kludi Ista",
+   "anhang": "",
+   "neu": true
+  },
+  {
+   "basis": "ASWZ12KLISTATEKEW",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "ohne",
+   "preise": {
+    "-": 209.6
+   },
+   "titel": "Trockenbau Absperrventil mit Wasserzähler 1/2\", Kalt- und Warmwasser Kludi Ista",
+   "anhang": "",
+   "neu": true
+  },
+  {
+   "basis": "ASWZ12KLTECHTEK",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "ohne",
+   "preise": {
+    "-": 159.8
+   },
+   "titel": "Trockenbau Absperrventil mit Wasserzähler 1/2\", Kaltwasser Kludi Techem",
+   "anhang": "",
+   "neu": true
+  },
+  {
+   "basis": "ASWZ12KLTECHTEKEW",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "ohne",
+   "preise": {
+    "-": 209.6
+   },
+   "titel": "Trockenbau Absperrventil mit Wasserzähler 1/2\", Kalt- und Warmwasser Kludi Techem",
+   "anhang": "",
+   "neu": true
+  },
+  {
+   "basis": "ASWZ34GRALLMTEK",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "ohne",
+   "preise": {
+    "-": 169.0
+   },
+   "titel": "Trockenbau Absperrventil mit Wasserzähler 3/4\", Kaltwasser GROHE Allmess",
+   "anhang": "",
+   "neu": true
+  },
+  {
+   "basis": "ASWZ34GRALLMTEKEW",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "ohne",
+   "preise": {
+    "-": 210.8
+   },
+   "titel": "Trockenbau Absperrventil mit Wasserzähler 3/4\", Kalt- und Warmwasser GROHE Allmess",
+   "anhang": "",
+   "neu": true
+  },
+  {
+   "basis": "ASWZ34GRISTATEK",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "ohne",
+   "preise": {
+    "-": 169.0
+   },
+   "titel": "Trockenbau Absperrventil mit Wasserzähler 3/4\", Kaltwasser GROHE Ista",
+   "anhang": "",
+   "neu": true
+  },
+  {
+   "basis": "ASWZ34GRISTATEKEW",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "ohne",
+   "preise": {
+    "-": 210.8
+   },
+   "titel": "Trockenbau Absperrventil mit Wasserzähler 3/4\", Kalt- und Warmwasser GROHE Ista",
+   "anhang": "",
+   "neu": true
+  },
+  {
+   "basis": "ASWZ34GRTECHTEK",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "ohne",
+   "preise": {
+    "-": 206.5
+   },
+   "titel": "Trockenbau Absperrventil mit Wasserzähler 3/4\", Kaltwasser GROHE Techem",
+   "anhang": "",
+   "neu": true
+  },
+  {
+   "basis": "ASWZ34GRTECHTEKEW",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "ohne",
+   "preise": {
+    "-": 344.7
+   },
+   "titel": "Trockenbau Absperrventil mit Wasserzähler 3/4\", Kalt- und Warmwasser GROHE Techem",
+   "anhang": "",
+   "neu": true
+  },
+  {
+   "basis": "ASWZ34KLALLMTEK",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "ohne",
+   "preise": {
+    "-": 169.0
+   },
+   "titel": "Trockenbau Absperrventil mit Wasserzähler 3/4\", Kaltwasser Kludi Allmess",
+   "anhang": "",
+   "neu": true
+  },
+  {
+   "basis": "ASWZ34KLALLMTEKEW",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "ohne",
+   "preise": {
+    "-": 210.8
+   },
+   "titel": "Trockenbau Absperrventil mit Wasserzähler 3/4\", Kalt- und Warmwasser Kludi Allmess",
+   "anhang": "",
+   "neu": true
+  },
+  {
+   "basis": "ASWZ34KLISTATEK",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "ohne",
+   "preise": {
+    "-": 169.0
+   },
+   "titel": "Trockenbau Absperrventil mit Wasserzähler 3/4\", Kaltwasser Kludi Ista",
+   "anhang": "",
+   "neu": true
+  },
+  {
+   "basis": "ASWZ34KLISTATEKEW",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "ohne",
+   "preise": {
+    "-": 210.8
+   },
+   "titel": "Trockenbau Absperrventil mit Wasserzähler 3/4\", Kalt- und Warmwasser Kludi Ista",
+   "anhang": "",
+   "neu": true
+  },
+  {
+   "basis": "ASWZ34KLTECHTEK",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "ohne",
+   "preise": {
+    "-": 214.3
+   },
+   "titel": "Trockenbau Absperrventil mit Wasserzähler 3/4\", Kaltwasser Kludi Techem",
+   "anhang": "",
+   "neu": true
+  },
+  {
+   "basis": "ASWZ34KLTECHTEKEW",
+   "kategorie": "Absperrung",
+   "rohrzusatz": "ohne",
+   "preise": {
+    "-": 353.2
+   },
+   "titel": "Trockenbau Absperrventil mit Wasserzähler 3/4\", Kalt- und Warmwasser Kludi Techem",
+   "anhang": "",
+   "neu": true
+  },
+  {
+   "basis": "ASF12KemperMDK",
+   "kategorie": "Außenarmatur",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 337.4,
+    "18-20": 349.2
+   },
+   "titel": "Mauerwerk Absperrventil frostsicher 1/2\", Durchschleifsystem Kemper Frosti",
+   "anhang": ""
+  },
+  {
+   "basis": "ASF12KemperXLMDK",
+   "kategorie": "Außenarmatur",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 347.2,
+    "18-20": 359.3
+   },
+   "titel": "Mauerwerk Absperrventil frostsicher 1/2\", Durchschleifsystem Kemper Frosti XL",
+   "anhang": ""
+  },
+  {
+   "basis": "ASF34KemperMDK",
+   "kategorie": "Außenarmatur",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 346.2,
+    "18-20": 358.3
+   },
+   "titel": "Mauerwerk Absperrventil frostsicher 3/4\", Durchschleifsystem Kemper Frosti",
+   "anhang": ""
+  },
+  {
+   "basis": "ASF34KemperXLMDK",
+   "kategorie": "Außenarmatur",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 359.2,
+    "18-20": 371.7
+   },
+   "titel": "Mauerwerk Absperrventil frostsicher 3/4\", Durchschleifsystem Kemper Frosti XL",
+   "anhang": ""
+  },
+  {
+   "basis": "BWHDKDW",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 215.5,
+    "18-20": 230.5
+   },
+   "titel": "Hybrid Badewanne AP-Armatur, Doppelwandscheibe für Kalt- und Warmwasser",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "BWHDKEW",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 185.7,
+    "18-20": 198.6
+   },
+   "titel": "Hybrid Badewanne AP-Armatur, Doppelwandscheibe für Kaltwasser",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "BWHEKDW",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 185.7,
+    "18-20": 198.6
+   },
+   "titel": "Hybrid Badewanne AP-Armatur, Doppelwandscheibe für Warmwasser",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "BWHEKEW",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 136.5,
+    "18-20": 146.9
+   },
+   "titel": "Hybrid Badewanne AP-Armatur",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "BWMDKDW",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 204.8,
+    "18-20": 219.0
+   },
+   "titel": "Mauerwerk Badewanne AP-Armatur, Doppelwandscheibe für Kalt- und Warmwasser",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "BWMDKEW",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 176.4,
+    "18-20": 188.8
+   },
+   "titel": "Mauerwerk Badewanne AP-Armatur, Doppelwandscheibe für Kaltwasser",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "BWMEKDW",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 176.4,
+    "18-20": 188.8
+   },
+   "titel": "Mauerwerk Badewanne AP-Armatur, Doppelwandscheibe für Warmwasser",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "BWMEKEW",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 129.5,
+    "18-20": 139.6
+   },
+   "titel": "Mauerwerk Badewanne AP-Armatur",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "BWUP0150018MEKEWLI",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 468.0,
+    "18-20": 496.0
+   },
+   "titel": "Mauerwerk Badewanne UP-Armatur, Handbrause links hansGROHE iBox universal 2",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP0150018MEKEWRE",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 468.0,
+    "18-20": 496.0
+   },
+   "titel": "Mauerwerk Badewanne UP-Armatur, Handbrause rechts hansGROHE iBox universal 2",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP0150018MEKEWU",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 468.0,
+    "18-20": 496.0
+   },
+   "titel": "Mauerwerk Badewanne UP-Armatur, Handbrause unten hansGROHE iBox universal 2",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP0150018TEKEWLI",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 492.5,
+    "18-20": 522.0
+   },
+   "titel": "Trockenbau Badewanne UP-Armatur, Handbrause links hansGROHE iBox universal 2",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP0150018TEKEWRE",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 492.5,
+    "18-20": 522.0
+   },
+   "titel": "Trockenbau Badewanne UP-Armatur, Handbrause rechts hansGROHE iBox universal 2",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP0150018TEKEWU",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 492.5,
+    "18-20": 522.0
+   },
+   "titel": "Trockenbau Badewanne UP-Armatur, Handbrause unten hansGROHE iBox universal 2",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP1800MEKEWLI",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 424.3,
+    "18-20": 449.6
+   },
+   "titel": "Mauerwerk Badewanne UP-Armatur, Handbrause links hansGROHE iBox universal",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP1800MEKEWRE",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 424.3,
+    "18-20": 449.6
+   },
+   "titel": "Mauerwerk Badewanne UP-Armatur, Handbrause rechts hansGROHE iBox universal",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP1800MEKEWU",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 424.3,
+    "18-20": 449.6
+   },
+   "titel": "Mauerwerk Badewanne UP-Armatur, Handbrause unten hansGROHE iBox universal",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP1800TEKEWLI",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 446.5,
+    "18-20": 473.2
+   },
+   "titel": "Trockenbau Badewanne UP-Armatur, Handbrause links hansGROHE iBox universal",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP1800TEKEWRE",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 446.5,
+    "18-20": 473.2
+   },
+   "titel": "Trockenbau Badewanne UP-Armatur, Handbrause rechts hansGROHE iBox universal",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP1800TEKEWU",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 446.5,
+    "18-20": 473.2
+   },
+   "titel": "Trockenbau Badewanne UP-Armatur, Handbrause unten hansGROHE iBox universal",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP35604MEKEWLI",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 412.7,
+    "18-20": 437.4
+   },
+   "titel": "Mauerwerk Badewanne UP-Armatur, Handbrause links GROHE Universal Rapido Smart Box",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP35604MEKEWRE",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 412.7,
+    "18-20": 437.4
+   },
+   "titel": "Mauerwerk Badewanne UP-Armatur, Handbrause rechts GROHE Universal Rapido Smart Box",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP35604MEKEWU",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 412.7,
+    "18-20": 437.4
+   },
+   "titel": "Mauerwerk Badewanne UP-Armatur, Handbrause unten GROHE Universal Rapido Smart Box",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP35604TEKEWLI",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 434.4,
+    "18-20": 460.3
+   },
+   "titel": "Trockenbau Badewanne UP-Armatur, Handbrause links GROHE Universal Rapido Smart Box",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP35604TEKEWRE",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 434.4,
+    "18-20": 460.3
+   },
+   "titel": "Trockenbau Badewanne UP-Armatur, Handbrause rechts GROHE Universal Rapido Smart Box",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP35604TEKEWU",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 434.4,
+    "18-20": 460.3
+   },
+   "titel": "Trockenbau Badewanne UP-Armatur, Handbrause unten GROHE Universal Rapido Smart Box",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP574037MEKEWLI",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 435.2,
+    "18-20": 465.5
+   },
+   "titel": "Mauerwerk Badewanne UP-Armatur, Handbrause links LAUFEN Simibox Light",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP574037MEKEWRE",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 435.2,
+    "18-20": 465.5
+   },
+   "titel": "Mauerwerk Badewanne UP-Armatur, Handbrause rechts LAUFEN Simibox Light",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP574037MEKEWU",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 435.2,
+    "18-20": 465.5
+   },
+   "titel": "Mauerwerk Badewanne UP-Armatur, Handbrause unten LAUFEN Simibox Light",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP574037TEKEWLI",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 458.0,
+    "18-20": 489.9
+   },
+   "titel": "Trockenbau Badewanne UP-Armatur, Handbrause links LAUFEN Simibox Light",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP574037TEKEWRE",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 458.0,
+    "18-20": 489.9
+   },
+   "titel": "Trockenbau Badewanne UP-Armatur, Handbrause rechts LAUFEN Simibox Light",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP574037TEKEWU",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 458.0,
+    "18-20": 489.9
+   },
+   "titel": "Trockenbau Badewanne UP-Armatur, Handbrause unten LAUFEN Simibox Light",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP8000MEKEWLI",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 416.9,
+    "18-20": 441.8
+   },
+   "titel": "Mauerwerk Badewanne UP-Armatur, Handbrause links HANSA BLUEBOX",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP8000MEKEWRE",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 416.9,
+    "18-20": 441.8
+   },
+   "titel": "Mauerwerk Badewanne UP-Armatur, Handbrause rechts HANSA BLUEBOX",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP8000MEKEWU",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 416.9,
+    "18-20": 441.8
+   },
+   "titel": "Mauerwerk Badewanne UP-Armatur, Handbrause unten HANSA BLUEBOX",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP8000TEKEWLI",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 438.7,
+    "18-20": 464.9
+   },
+   "titel": "Trockenbau Badewanne UP-Armatur, Handbrause links HANSA BLUEBOX",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP8000TEKEWRE",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 438.7,
+    "18-20": 464.9
+   },
+   "titel": "Trockenbau Badewanne UP-Armatur, Handbrause rechts HANSA BLUEBOX",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP8000TEKEWU",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 438.7,
+    "18-20": 464.9
+   },
+   "titel": "Trockenbau Badewanne UP-Armatur, Handbrause unten HANSA BLUEBOX",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP88022MEKEWLI",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 400.3,
+    "18-20": 424.2
+   },
+   "titel": "Mauerwerk Badewanne UP-Armatur, Handbrause links KLUDI-SLIM.BOXX",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP88022MEKEWRE",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 400.3,
+    "18-20": 424.2
+   },
+   "titel": "Mauerwerk Badewanne UP-Armatur, Handbrause rechts KLUDI-SLIM.BOXX",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP88022MEKEWU",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 400.3,
+    "18-20": 424.2
+   },
+   "titel": "Mauerwerk Badewanne UP-Armatur, Handbrause unten KLUDI-SLIM.BOXX",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP88022TEKEWLI",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 421.3,
+    "18-20": 446.4
+   },
+   "titel": "Trockenbau Badewanne UP-Armatur, Handbrause links KLUDI-SLIM.BOXX",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP88022TEKEWRE",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 421.3,
+    "18-20": 446.4
+   },
+   "titel": "Trockenbau Badewanne UP-Armatur, Handbrause rechts KLUDI-SLIM.BOXX",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUP88022TEKEWU",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 421.3,
+    "18-20": 446.4
+   },
+   "titel": "Trockenbau Badewanne UP-Armatur, Handbrause unten KLUDI-SLIM.BOXX",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUPEASYMEKEWLI",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 412.7,
+    "18-20": 437.4
+   },
+   "titel": "Mauerwerk Badewanne UP-Armatur, Handbrause links Ideal Standard / V&B Easy-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUPEASYMEKEWRE",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 412.7,
+    "18-20": 437.4
+   },
+   "titel": "Mauerwerk Badewanne UP-Armatur, Handbrause rechts Ideal Standard / V&B Easy-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUPEASYMEKEWU",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 412.7,
+    "18-20": 437.4
+   },
+   "titel": "Mauerwerk Badewanne UP-Armatur, Handbrause unten Ideal Standard / V&B Easy-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUPEASYTEKEWLI",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 434.4,
+    "18-20": 460.3
+   },
+   "titel": "Trockenbau Badewanne UP-Armatur, Handbrause links Ideal Standard / V&B Easy-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUPEASYTEKEWRE",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 434.4,
+    "18-20": 460.3
+   },
+   "titel": "Trockenbau Badewanne UP-Armatur, Handbrause rechts Ideal Standard / V&B Easy-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUPEASYTEKEWU",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 434.4,
+    "18-20": 460.3
+   },
+   "titel": "Trockenbau Badewanne UP-Armatur, Handbrause unten Ideal Standard / V&B Easy-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUPVIG88011MEKEWLI",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 422.8,
+    "18-20": 448.1
+   },
+   "titel": "Mauerwerk Badewanne UP-Armatur, Handbrause links GC VIGOUR-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUPVIG88011MEKEWRE",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 422.8,
+    "18-20": 448.1
+   },
+   "titel": "Mauerwerk Badewanne UP-Armatur, Handbrause rechts GC VIGOUR-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUPVIG88011MEKEWU",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 445.0,
+    "18-20": 448.1
+   },
+   "titel": "Mauerwerk Badewanne UP-Armatur, Handbrause unten GC VIGOUR-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUPVIG88011TEKEWLI",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 445.0,
+    "18-20": 471.6
+   },
+   "titel": "Trockenbau Badewanne UP-Armatur, Handbrause links GC VIGOUR-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUPVIG88011TEKEWRE",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 445.0,
+    "18-20": 471.6
+   },
+   "titel": "Trockenbau Badewanne UP-Armatur, Handbrause rechts GC VIGOUR-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "BWUPVIG88011TEKEWU",
+   "kategorie": "Badewanne",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 445.0,
+    "18-20": 471.6
+   },
+   "titel": "Trockenbau Badewanne UP-Armatur, Handbrause unten GC VIGOUR-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUHDKDW",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 230.3,
+    "18-20": 246.3
+   },
+   "titel": "Hybrid Dusche AP-Armatur, Doppelwandscheibe für Kalt- und Warmwasser",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "DUHDKEW",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 198.0,
+    "18-20": 211.7
+   },
+   "titel": "Hybrid Dusche AP-Armatur, Doppelwandscheibe für Kaltwasser",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "DUHEKDW",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 198.5,
+    "18-20": 211.7
+   },
+   "titel": "Hybrid Dusche AP-Armatur, Doppelwandscheibe für Warmwasser",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "DUHEKEW",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 141.5,
+    "18-20": 158.5
+   },
+   "titel": "Hybrid Dusche AP-Armatur",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "DUMDKDW",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 218.9,
+    "18-20": 234.1
+   },
+   "titel": "Mauerwerk Dusche AP-Armatur, Doppelwandscheibe für Kalt- und Warmwasser",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "DUMDKEW",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 188.1,
+    "18-20": 201.3
+   },
+   "titel": "Mauerwerk Dusche AP-Armatur, Doppelwandscheibe für Kaltwasser",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "DUMEKDW",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 188.1,
+    "18-20": 201.3
+   },
+   "titel": "Mauerwerk Dusche AP-Armatur, Doppelwandscheibe für Warmwasser",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "DUMEKEW",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 134.5,
+    "18-20": 150.7
+   },
+   "titel": "Mauerwerk Dusche AP-Armatur",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "DUUP0150018MEKEWLI",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 435.1,
+    "18-20": 461.0
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause links hansGROHE iBox universal 2",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP0150018MEKEWLIK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 467.3,
+    "18-20": 495.3
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause links hansGROHE iBox universal 2",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP0150018MEKEWRE",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 435.1,
+    "18-20": 461.0
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause rechts hansGROHE iBox universal 2",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP0150018MEKEWREK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 467.3,
+    "18-20": 495.3
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause rechts hansGROHE iBox universal 2",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP0150018MEKEWU15",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 435.4,
+    "18-20": 461.4
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause unten 15cm hansGROHE iBox universal 2",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP0150018MEKEWU15K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 469.4,
+    "18-20": 497.5
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 15cm hansGROHE iBox universal 2",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP0150018MEKEWU20",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 436.2,
+    "18-20": 462.3
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause unten 20cm hansGROHE iBox universal 2",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP0150018MEKEWU20K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 465.7,
+    "18-20": 493.6
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 20cm hansGROHE iBox universal 2",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP0150018MEKEWU3K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 380.0,
+    "18-20": 402.7
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, 3 Rohre nach unten hansGROHE iBox universal 2",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP0150018TEKEWLI",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 457.9,
+    "18-20": 485.2
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause links hansGROHE iBox universal 2",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP0150018TEKEWLIK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 494.0,
+    "18-20": 523.6
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause links hansGROHE iBox universal 2",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP0150018TEKEWRE",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 457.9,
+    "18-20": 485.2
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause rechts hansGROHE iBox universal 2",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP0150018TEKEWREK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 494.0,
+    "18-20": 523.6
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause rechts hansGROHE iBox universal 2",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP0150018TEKEWU15",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 458.2,
+    "18-20": 485.6
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause unten 15cm hansGROHE iBox universal 2",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP0150018TEKEWU15K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 494.0,
+    "18-20": 523.6
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 15cm hansGROHE iBox universal 2",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP0150018TEKEWU20",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 459.1,
+    "18-20": 486.6
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause unten 20cm hansGROHE iBox universal 2",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP0150018TEKEWU20K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 490.2,
+    "18-20": 519.5
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 20cm hansGROHE iBox universal 2",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP0150018TEKEWU3K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 399.9,
+    "18-20": 423.8
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, 3 Rohre nach unten hansGROHE iBox universal 2",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP1800MEKEWLI",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 396.7,
+    "18-20": 420.4
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause links hansGROHE iBox universal",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP1800MEKEWLIK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 425.2,
+    "18-20": 450.6
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause links hansGROHE iBox universal",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP1800MEKEWRE",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 394.9,
+    "18-20": 418.5
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause rechts hansGROHE iBox universal",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP1800MEKEWREK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 431.6,
+    "18-20": 457.3
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause rechts hansGROHE iBox universal",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP1800MEKEWU15",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 393.9,
+    "18-20": 417.5
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause unten 15cm hansGROHE iBox universal",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP1800MEKEWU15K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 444.2,
+    "18-20": 470.8
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 15cm hansGROHE iBox universal",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP1800MEKEWU20",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 397.8,
+    "18-20": 421.5
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause unten 20cm hansGROHE iBox universal",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP1800MEKEWU20K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 425.9,
+    "18-20": 451.4
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 20cm hansGROHE iBox universal",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP1800MEKEWU3K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 373.2,
+    "18-20": 395.5
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, 3 Rohre nach unten hansGROHE iBox universal",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP1800TEKEWLI",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 417.5,
+    "18-20": 442.5
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause links hansGROHE iBox universal",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP1800TEKEWLIK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 447.5,
+    "18-20": 474.2
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause links hansGROHE iBox universal",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP1800TEKEWRE",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 415.6,
+    "18-20": 440.4
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause rechts hansGROHE iBox universal",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP1800TEKEWREK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 454.2,
+    "18-20": 481.4
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause rechts hansGROHE iBox universal",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP1800TEKEWU15",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 414.6,
+    "18-20": 439.4
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause unten 15cm hansGROHE iBox universal",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP1800TEKEWU15K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 467.5,
+    "18-20": 495.5
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 15cm hansGROHE iBox universal",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP1800TEKEWU20",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 418.6,
+    "18-20": 443.6
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause unten 20cm hansGROHE iBox universal",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP1800TEKEWU20K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 448.3,
+    "18-20": 475.1
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 20cm hansGROHE iBox universal",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP1800TEKEWU3K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 392.7,
+    "18-20": 416.2
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, 3 Rohre nach unten hansGROHE iBox universal",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP35604MEKEWLI",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 385.7,
+    "18-20": 408.8
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause links GROHE Universal Rapido Smart Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP35604MEKEWLIK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 416.6,
+    "18-20": 441.5
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause links GROHE Universal Rapido Smart Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP35604MEKEWRE",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 384.0,
+    "18-20": 407.0
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause rechts GROHE Universal Rapido Smart Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP35604MEKEWREK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 418.7,
+    "18-20": 443.8
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause rechts GROHE Universal Rapido Smart Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP35604MEKEWU15",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 385.1,
+    "18-20": 408.1
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause unten 15cm GROHE Universal Rapido Smart Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP35604MEKEWU15K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 419.5,
+    "18-20": 444.6
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 15cm GROHE Universal Rapido Smart Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP35604MEKEWU20",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 381.9,
+    "18-20": 404.8
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause unten 20cm GROHE Universal Rapido Smart Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP35604MEKEWU20K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 412.5,
+    "18-20": 437.2
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 20cm GROHE Universal Rapido Smart Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP35604MEKEWU3K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 365.1,
+    "18-20": 386.9
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, 3 Rohre nach unten GROHE Universal Rapido Smart Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP35604TEKEWLI",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 405.9,
+    "18-20": 430.2
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause links GROHE Universal Rapido Smart Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP35604TEKEWLIK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 438.4,
+    "18-20": 464.6
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause links GROHE Universal Rapido Smart Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP35604TEKEWRE",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 404.2,
+    "18-20": 428.4
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause rechts GROHE Universal Rapido Smart Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP35604TEKEWREK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 440.7,
+    "18-20": 467.0
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause rechts GROHE Universal Rapido Smart Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP35604TEKEWU15",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 405.2,
+    "18-20": 429.4
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause unten 15cm GROHE Universal Rapido Smart Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP35604TEKEWU15K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 441.5,
+    "18-20": 467.9
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 15cm GROHE Universal Rapido Smart Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP35604TEKEWU20",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 402.0,
+    "18-20": 426.0
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause unten 20cm GROHE Universal Rapido Smart Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP35604TEKEWU20K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 434.2,
+    "18-20": 460.2
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 20cm GROHE Universal Rapido Smart Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP35604TEKEWU3K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 384.2,
+    "18-20": 407.2
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, 3 Rohre nach unten GROHE Universal Rapido Smart Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP574037MEKEWLI",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 419.8,
+    "18-20": 444.8
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause links LAUFEN Simibox Light",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP574037MEKEWLIK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 448.2,
+    "18-20": 474.9
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause links LAUFEN Simibox Light",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP574037MEKEWRE",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 421.6,
+    "18-20": 446.8
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause rechts LAUFEN Simibox Light",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP574037MEKEWREK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 447.8,
+    "18-20": 474.6
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause rechts LAUFEN Simibox Light",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP574037MEKEWU15",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 436.7,
+    "18-20": 462.7
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause unten 15cm LAUFEN Simibox Light",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP574037MEKEWU15K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 466.7,
+    "18-20": 494.6
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 15cm LAUFEN Simibox Light",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP574037MEKEWU20",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 419.8,
+    "18-20": 444.8
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause unten 20cm LAUFEN Simibox Light",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP574037MEKEWU20K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 447.4,
+    "18-20": 474.1
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 20cm LAUFEN Simibox Light",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP574037MEKEWU3K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 395.3,
+    "18-20": 418.9
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, 3 Rohre nach unten LAUFEN Simibox Light",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP574037TEKEWLI",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 441.8,
+    "18-20": 468.2
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause links LAUFEN Simibox Light",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP574037TEKEWLIK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 471.7,
+    "18-20": 499.9
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause links LAUFEN Simibox Light",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP574037TEKEWRE",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 443.7,
+    "18-20": 470.3
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause rechts LAUFEN Simibox Light",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP574037TEKEWREK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 471.3,
+    "18-20": 499.5
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause rechts LAUFEN Simibox Light",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP574037TEKEWU15",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 459.5,
+    "18-20": 487.0
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause unten 15cm LAUFEN Simibox Light",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP574037TEKEWU15K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 491.1,
+    "18-20": 520.5
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 15cm LAUFEN Simibox Light",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP574037TEKEWU20",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 441.8,
+    "18-20": 468.2
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause unten 20cm LAUFEN Simibox Light",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP574037TEKEWU20K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 470.9,
+    "18-20": 499.1
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 20cm LAUFEN Simibox Light",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP574037TEKEWU3K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 416.0,
+    "18-20": 440.9
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, 3 Rohre nach unten LAUFEN Simibox Light",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP8000MEKEWLI",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 392.3,
+    "18-20": 415.8
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause links HANSA BLUEBOX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP8000MEKEWLIK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 418.4,
+    "18-20": 443.4
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause links HANSA BLUEBOX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP8000MEKEWRE",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 392.3,
+    "18-20": 415.8
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause rechts HANSA BLUEBOX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP8000MEKEWREK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 422.5,
+    "18-20": 447.7
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause rechts HANSA BLUEBOX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP8000MEKEWU15",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 391.6,
+    "18-20": 415.0
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause unten 15cm HANSA BLUEBOX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP8000MEKEWU15K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 422.8,
+    "18-20": 448.1
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 15cm HANSA BLUEBOX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP8000MEKEWU20",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 387.1,
+    "18-20": 410.3
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause unten 20cm HANSA BLUEBOX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP8000MEKEWU20K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 424.7,
+    "18-20": 450.0
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 20cm HANSA BLUEBOX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP8000MEKEWU3K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 366.4,
+    "18-20": 388.3
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, 3 Rohre nach unten HANSA BLUEBOX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP8000TEKEWLI",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 412.9,
+    "18-20": 437.6
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause links HANSA BLUEBOX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP8000TEKEWLIK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 440.4,
+    "18-20": 466.7
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause links HANSA BLUEBOX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP8000TEKEWRE",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 412.9,
+    "18-20": 437.6
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause rechts HANSA BLUEBOX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP8000TEKEWREK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 444.7,
+    "18-20": 471.2
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause rechts HANSA BLUEBOX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP8000TEKEWU15",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 412.1,
+    "18-20": 436.7
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause unten 15cm HANSA BLUEBOX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP8000TEKEWU15K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 445.0,
+    "18-20": 471.6
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 15cm HANSA BLUEBOX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP8000TEKEWU20",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 407.4,
+    "18-20": 431.8
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause unten 20cm HANSA BLUEBOX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP8000TEKEWU20K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 447.0,
+    "18-20": 473.7
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 20cm HANSA BLUEBOX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP8000TEKEWU3K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 385.6,
+    "18-20": 408.7
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, 3 Rohre nach unten HANSA BLUEBOX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP88022MEKEWLI",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 375.4,
+    "18-20": 397.9
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause links KLUDI-SLIM.BOXX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP88022MEKEWLIK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 399.8,
+    "18-20": 423.6
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause links KLUDI-SLIM.BOXX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP88022MEKEWRE",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 374.4,
+    "18-20": 396.8
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause rechts KLUDI-SLIM.BOXX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP88022MEKEWREK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 401.2,
+    "18-20": 425.1
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause rechts KLUDI-SLIM.BOXX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP88022MEKEWU15",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 386.5,
+    "18-20": 409.6
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause unten 15cm KLUDI-SLIM.BOXX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP88022MEKEWU15K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 413.7,
+    "18-20": 438.5
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 15cm KLUDI-SLIM.BOXX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP88022MEKEWU20",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 375.1,
+    "18-20": 397.5
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause unten 20cm KLUDI-SLIM.BOXX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP88022MEKEWU20K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 401.5,
+    "18-20": 425.5
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 20cm KLUDI-SLIM.BOXX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP88022MEKEWU3K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 348.1,
+    "18-20": 368.9
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, 3 Rohre nach unten KLUDI-SLIM.BOXX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP88022TEKEWLI",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 395.1,
+    "18-20": 418.7
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause links KLUDI-SLIM.BOXX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP88022TEKEWLIK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 420.7,
+    "18-20": 445.9
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause links KLUDI-SLIM.BOXX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP88022TEKEWRE",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 394.1,
+    "18-20": 417.7
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause rechts KLUDI-SLIM.BOXX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP88022TEKEWREK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 422.2,
+    "18-20": 447.5
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause rechts KLUDI-SLIM.BOXX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP88022TEKEWU15",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 406.7,
+    "18-20": 431.0
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause unten 15cm KLUDI-SLIM.BOXX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP88022TEKEWU15K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 435.4,
+    "18-20": 461.5
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 15cm KLUDI-SLIM.BOXX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP88022TEKEWU20",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 394.8,
+    "18-20": 418.4
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause unten 20cm KLUDI-SLIM.BOXX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP88022TEKEWU20K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 422.6,
+    "18-20": 447.8
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 20cm KLUDI-SLIM.BOXX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUP88022TEKEWU3K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 366.3,
+    "18-20": 388.3
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, 3 Rohre nach unten KLUDI-SLIM.BOXX",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPEASYMEKEWLI",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 385.4,
+    "18-20": 408.5
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause links Ideal Standard / V&B Easy-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPEASYMEKEWLIK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 417.2,
+    "18-20": 442.2
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause links Ideal Standard / V&B Easy-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPEASYMEKEWRE",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 389.1,
+    "18-20": 412.4
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause rechts Ideal Standard / V&B Easy-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPEASYMEKEWREK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 414.3,
+    "18-20": 439.1
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause rechts Ideal Standard / V&B Easy-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPEASYMEKEWU15",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 387.8,
+    "18-20": 411.0
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause unten 15cm Ideal Standard / V&B Easy-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPEASYMEKEWU15K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 420.9,
+    "18-20": 446.1
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 15cm Ideal Standard / V&B Easy-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPEASYMEKEWU20",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 387.8,
+    "18-20": 411.0
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause unten 20cm Ideal Standard / V&B Easy-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPEASYMEKEWU20K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 414.7,
+    "18-20": 439.6
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 20cm Ideal Standard / V&B Easy-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPEASYMEKEWU3K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 366.5,
+    "18-20": 388.4
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, 3 Rohre nach unten Ideal Standard / V&B Easy-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPEASYTEKEWLI",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 405.7,
+    "18-20": 430.0
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause links Ideal Standard / V&B Easy-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPEASYTEKEWLIK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 439.1,
+    "18-20": 465.3
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause links Ideal Standard / V&B Easy-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPEASYTEKEWRE",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 409.6,
+    "18-20": 434.0
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause rechts Ideal Standard / V&B Easy-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPEASYTEKEWREK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 436.0,
+    "18-20": 462.1
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause rechts Ideal Standard / V&B Easy-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPEASYTEKEWU15",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 408.1,
+    "18-20": 432.5
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause unten 15cm Ideal Standard / V&B Easy-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPEASYTEKEWU15K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 443.0,
+    "18-20": 469.5
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 15cm Ideal Standard / V&B Easy-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPEASYTEKEWU20",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 408.1,
+    "18-20": 432.5
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause unten 20cm Ideal Standard / V&B Easy-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPEASYTEKEWU20K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 511.4,
+    "18-20": 547.1
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 20cm Ideal Standard / V&B Easy-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPEASYTEKEWU3K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 385.7,
+    "18-20": 408.8
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, 3 Rohre nach unten Ideal Standard / V&B Easy-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPVIG88011MEKEWLI",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 391.1,
+    "18-20": 414.5
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause links GC VIGOUR-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPVIG88011MEKEWLIK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 419.3,
+    "18-20": 444.4
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause links GC VIGOUR-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPVIG88011MEKEWRE",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 386.9,
+    "18-20": 410.1
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause rechts GC VIGOUR-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPVIG88011MEKEWREK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 418.3,
+    "18-20": 443.3
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause rechts GC VIGOUR-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPVIG88011MEKEWU15",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 405.1,
+    "18-20": 429.3
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause unten 15cm GC VIGOUR-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPVIG88011MEKEWU15K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 433.2,
+    "18-20": 459.1
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 15cm GC VIGOUR-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPVIG88011MEKEWU20",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 391.8,
+    "18-20": 415.2
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, Handbrause unten 20cm GC VIGOUR-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPVIG88011MEKEWU20K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 423.4,
+    "18-20": 448.6
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 20cm GC VIGOUR-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPVIG88011MEKEWU3K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 368.5,
+    "18-20": 390.5
+   },
+   "titel": "Mauerwerk Dusche UP-Armatur, mit Kopfbrause, 3 Rohre nach unten GC VIGOUR-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPVIG88011TEKEWLI",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 411.6,
+    "18-20": 436.2
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause links GC VIGOUR-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPVIG88011TEKEWLIK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 441.3,
+    "18-20": 467.7
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause links GC VIGOUR-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPVIG88011TEKEWRE",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 407.3,
+    "18-20": 431.6
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause rechts GC VIGOUR-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPVIG88011TEKEWREK",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 440.2,
+    "18-20": 466.5
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause rechts GC VIGOUR-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPVIG88011TEKEWU15",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 426.3,
+    "18-20": 451.8
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause unten 15cm GC VIGOUR-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPVIG88011TEKEWU15K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 455.9,
+    "18-20": 483.2
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 15cm GC VIGOUR-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPVIG88011TEKEWU20",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 412.3,
+    "18-20": 436.9
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, Handbrause unten 20cm GC VIGOUR-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPVIG88011TEKEWU20K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 445.5,
+    "18-20": 472.2
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, Handbrause unten 20cm GC VIGOUR-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "DUUPVIG88011TEKEWU3K",
+   "kategorie": "Dusche",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 387.7,
+    "18-20": 410.9
+   },
+   "titel": "Trockenbau Dusche UP-Armatur, mit Kopfbrause, 3 Rohre nach unten GC VIGOUR-Box",
+   "anhang": ""
+  },
+  {
+   "basis": "KBMEK",
+   "kategorie": "Einzelanschlüsse",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 83.4,
+    "18-20": 89.1
+   },
+   "titel": "Mauerwerk Kopfbrause",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "KBTEK",
+   "kategorie": "Einzelanschlüsse",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 87.7,
+    "18-20": 93.8
+   },
+   "titel": "Trockenbau Kopfbrause",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WCMEK",
+   "kategorie": "Einzelanschlüsse",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 76.1,
+    "18-20": 81.4
+   },
+   "titel": "Mauerwerk WC",
+   "anhang": ""
+  },
+  {
+   "basis": "WCTEK",
+   "kategorie": "Einzelanschlüsse",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 80.1,
+    "18-20": 85.6
+   },
+   "titel": "Trockenbau WC",
+   "anhang": ""
+  },
+  {
+   "basis": "VHKDBM",
+   "kategorie": "Heizkörper",
+   "rohrzusatz": "doppelt",
+   "preise": {
+    "15-17": 130.5,
+    "18-20": 139.5
+   },
+   "titel": "Mauerwerk Ventilheizkörper, zum beidseitigen weiterführen im Wandbereich zwischen VL und RL verbundenen Rohren, für Sockelanschluss durchgehend",
+   "anhang": ""
+  },
+  {
+   "basis": "VHKM",
+   "kategorie": "Heizkörper",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 35.6,
+    "18-20": 38.0
+   },
+   "titel": "Mauerwerk Ventilheizkörper",
+   "anhang": ""
+  },
+  {
+   "basis": "VHKT",
+   "kategorie": "Heizkörper",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 37.4,
+    "18-20": 40.0
+   },
+   "titel": "Trockenbau Ventilheizkörper",
+   "anhang": ""
+  },
+  {
+   "basis": "VHKVSM",
+   "kategorie": "Heizkörper",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 35.3,
+    "18-20": 37.7
+   },
+   "titel": "Mauerwerk Ventilheizkörper versetzte Heizkörperbox, versetzter Anschluss von unten",
+   "anhang": ""
+  },
+  {
+   "basis": "VHKVST",
+   "kategorie": "Heizkörper",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 37.1,
+    "18-20": 39.5
+   },
+   "titel": "Trockenbau Ventilheizkörper versetzte Heizkörperbox, versetzter Anschluss von unten",
+   "anhang": ""
+  },
+  {
+   "basis": "VHKWLM",
+   "kategorie": "Heizkörper",
+   "rohrzusatz": "doppelt",
+   "preise": {
+    "15-17": 97.4,
+    "18-20": 93.1
+   },
+   "titel": "Mauerwerk Ventilheizkörper, zum linksseitigen weiterführen im Wandbereich, für Sockelanschluss von links",
+   "anhang": ""
+  },
+  {
+   "basis": "VHKWRM",
+   "kategorie": "Heizkörper",
+   "rohrzusatz": "doppelt",
+   "preise": {
+    "15-17": 97.4,
+    "18-20": 93.1
+   },
+   "titel": "Mauerwerk Ventilheizkörper, zum rechtsseitigen weiterführen im Wandbereich, für Sockelanschluss von rechts",
+   "anhang": ""
+  },
+  {
+   "basis": "ESPMEKEWPKB32O",
+   "kategorie": "Speicher",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 129.5,
+    "18-20": 129.5
+   },
+   "titel": "Mauerwerk Elektrospeicher Anbindung oben",
+   "anhang": ""
+  },
+  {
+   "basis": "ESPMEKEWPKB32U",
+   "kategorie": "Speicher",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 129.5,
+    "18-20": 129.5
+   },
+   "titel": "Mauerwerk Elektrospeicher Anbindung unten",
+   "anhang": ""
+  },
+  {
+   "basis": "ESPTEKEWPKB32O",
+   "kategorie": "Speicher",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 136.2,
+    "18-20": 136.2
+   },
+   "titel": "Trockenbau Elektrospeicher Anbindung oben",
+   "anhang": ""
+  },
+  {
+   "basis": "ESPTEKEWPKB32U",
+   "kategorie": "Speicher",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 136.2,
+    "18-20": 136.2
+   },
+   "titel": "Trockenbau Elektrospeicher Anbindung unten",
+   "anhang": ""
+  },
+  {
+   "basis": "FWMPKB32OU",
+   "kategorie": "Speicher",
+   "rohrzusatz": "doppelt",
+   "preise": {
+    "25-26": 285.1
+   },
+   "titel": "Mauerwerk Fernwärmespeicher Anbindung Sanitär unten/Heizung oben und unten",
+   "anhang": ""
+  },
+  {
+   "basis": "FWTPKB32OU",
+   "kategorie": "Speicher",
+   "rohrzusatz": "doppelt",
+   "preise": {
+    "25-26": 300.1
+   },
+   "titel": "Trockenbau Fernwärmespeicher Anbindung Sanitär unten/Heizung oben und unten",
+   "anhang": ""
+  },
+  {
+   "basis": "STDHEKPKB50O",
+   "kategorie": "Spültisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 109.7,
+    "18-20": 117.3
+   },
+   "titel": "Hybrid Spültisch für drucklose Armatur Anbindung oben",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "STDHEKPKB50U",
+   "kategorie": "Spültisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 109.7,
+    "18-20": 117.3
+   },
+   "titel": "Hybrid Spültisch für drucklose Armatur Anbindung unten",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "STDMEKPKB50O",
+   "kategorie": "Spültisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 104.4,
+    "18-20": 104.4
+   },
+   "titel": "Mauerwerk Spültisch für drucklose Armatur Anbindung oben",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "STDMEKPKB50U",
+   "kategorie": "Spültisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 104.4,
+    "18-20": 104.4
+   },
+   "titel": "Mauerwerk Spültisch für drucklose Armatur Anbindung unten",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "STHDKDWPKB50O",
+   "kategorie": "Spültisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 225.1,
+    "18-20": 240.8
+   },
+   "titel": "Hybrid Spültisch, Doppelwandscheibe für Kalt- und Warmwasser Anbindung oben",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "STHDKDWPKB50U",
+   "kategorie": "Spültisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 225.1,
+    "18-20": 240.8
+   },
+   "titel": "Hybrid Spültisch, Doppelwandscheibe für Kalt- und Warmwasser Anbindung unten",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "STHEKEWPKB50O",
+   "kategorie": "Spültisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 139.0,
+    "18-20": 148.6
+   },
+   "titel": "Hybrid Spültisch Anbindung oben",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "STHEKEWPKB50U",
+   "kategorie": "Spültisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 139.0,
+    "18-20": 148.6
+   },
+   "titel": "Hybrid Spültisch Anbindung unten",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "STMDKDWPKB50O",
+   "kategorie": "Spültisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 213.9,
+    "18-20": 228.8
+   },
+   "titel": "Mauerwerk Spültisch, Doppelwandscheibe für Kalt- und Warmwasser Anbindung oben",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "STMDKDWPKB50U",
+   "kategorie": "Spültisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 213.9,
+    "18-20": 228.8
+   },
+   "titel": "Mauerwerk Spültisch, Doppelwandscheibe für Kalt- und Warmwasser Anbindung unten",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "STMEKEWPKB50O",
+   "kategorie": "Spültisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 132.2,
+    "18-20": 141.3
+   },
+   "titel": "Mauerwerk Spültisch Anbindung oben",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "STMEKEWPKB50OALI",
+   "kategorie": "Spültisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 132.2,
+    "18-20": 141.3
+   },
+   "titel": "Mauerwerk Spültisch, Abfluss links Anbindung oben",
+   "anhang": ""
+  },
+  {
+   "basis": "STMEKEWPKB50OARE",
+   "kategorie": "Spültisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 132.2,
+    "18-20": 141.3
+   },
+   "titel": "Mauerwerk Spültisch, Abfluss rechts Anbindung oben",
+   "anhang": ""
+  },
+  {
+   "basis": "STMEKEWPKB50U",
+   "kategorie": "Spültisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 132.2,
+    "18-20": 141.3
+   },
+   "titel": "Mauerwerk Spültisch Anbindung unten",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "STMEKEWPKB50UALI",
+   "kategorie": "Spültisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 132.2,
+    "18-20": 141.3
+   },
+   "titel": "Mauerwerk Spültisch, Abfluss links Anbindung unten",
+   "anhang": ""
+  },
+  {
+   "basis": "STMEKEWPKB50UARE",
+   "kategorie": "Spültisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 132.2,
+    "18-20": 141.3
+   },
+   "titel": "Mauerwerk Spültisch, Abfluss rechts Anbindung unten",
+   "anhang": ""
+  },
+  {
+   "basis": "STTEKEWPKB50OALI",
+   "kategorie": "Spültisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 139.7,
+    "18-20": 148.6
+   },
+   "titel": "Trockenbau Spültisch, Abfluss links Anbindung oben",
+   "anhang": ""
+  },
+  {
+   "basis": "STTEKEWPKB50OARE",
+   "kategorie": "Spültisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 139.7,
+    "18-20": 148.6
+   },
+   "titel": "Trockenbau Spültisch, Abfluss rechts Anbindung oben",
+   "anhang": ""
+  },
+  {
+   "basis": "STTEKEWPKB50UALI",
+   "kategorie": "Spültisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 139.7,
+    "18-20": 148.6
+   },
+   "titel": "Trockenbau Spültisch, Abfluss links Anbindung unten",
+   "anhang": ""
+  },
+  {
+   "basis": "STTEKEWPKB50UARE",
+   "kategorie": "Spültisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 139.7,
+    "18-20": 148.6
+   },
+   "titel": "Trockenbau Spültisch, Abfluss rechts Anbindung unten",
+   "anhang": ""
+  },
+  {
+   "basis": "WMHL4000-0MDKO",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 200.7,
+    "18-20": 214.6
+   },
+   "titel": "Mauerwerk Waschmaschine HL4000.0, Doppelwandscheibe Anbindung oben",
+   "anhang": ""
+  },
+  {
+   "basis": "WMHL4000-0MDKU",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 200.7,
+    "18-20": 214.6
+   },
+   "titel": "Mauerwerk Waschmaschine HL4000.0, Doppelwandscheibe Anbindung unten",
+   "anhang": ""
+  },
+  {
+   "basis": "WMHL4000-0MEKO",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 135.2,
+    "18-20": 144.5
+   },
+   "titel": "Mauerwerk Waschmaschine HL4000.0 Anbindung oben",
+   "anhang": ""
+  },
+  {
+   "basis": "WMHL4000-0MEKU",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 135.2,
+    "18-20": 144.5
+   },
+   "titel": "Mauerwerk Waschmaschine HL4000.0 Anbindung unten",
+   "anhang": ""
+  },
+  {
+   "basis": "WMHL4000-0TDKO",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 211.2,
+    "18-20": 225.9
+   },
+   "titel": "Trockenbau Waschmaschine HL4000.0, Doppelwandscheibe Anbindung oben",
+   "anhang": ""
+  },
+  {
+   "basis": "WMHL4000-0TDKU",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 211.2,
+    "18-20": 225.9
+   },
+   "titel": "Trockenbau Waschmaschine HL4000.0, Doppelwandscheibe Anbindung unten",
+   "anhang": ""
+  },
+  {
+   "basis": "WMHL4000-0TEKO",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 142.2,
+    "18-20": 152.1
+   },
+   "titel": "Trockenbau Waschmaschine HL4000.0 Anbindung oben",
+   "anhang": ""
+  },
+  {
+   "basis": "WMHL4000-0TEKU",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 142.2,
+    "18-20": 152.1
+   },
+   "titel": "Trockenbau Waschmaschine HL4000.0 Anbindung unten",
+   "anhang": ""
+  },
+  {
+   "basis": "WMHL400HDKO",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 211.2,
+    "18-20": 225.9
+   },
+   "titel": "Hybrid Waschmaschine HL400, Doppelwandscheibe Anbindung oben",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WMHL400HDKU",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 211.2,
+    "18-20": 225.9
+   },
+   "titel": "Hybrid Waschmaschine HL400, Doppelwandscheibe Anbindung unten",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WMHL400HEKO",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 142.2,
+    "18-20": 152.1
+   },
+   "titel": "Hybrid Waschmaschine HL400 Anbindung oben",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WMHL400HEKU",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 142.2,
+    "18-20": 152.1
+   },
+   "titel": "Hybrid Waschmaschine HL400 Anbindung unten",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WMHL400MDKO",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 200.7,
+    "18-20": 214.6
+   },
+   "titel": "Mauerwerk Waschmaschine HL400, Doppelwandscheibe Anbindung oben",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WMHL400MDKU",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 200.7,
+    "18-20": 214.6
+   },
+   "titel": "Mauerwerk Waschmaschine HL400, Doppelwandscheibe Anbindung unten",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WMHL400MEKO",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 135.2,
+    "18-20": 144.5
+   },
+   "titel": "Mauerwerk Waschmaschine HL400 Anbindung oben",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WMHL400MEKU",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 135.2,
+    "18-20": 144.5
+   },
+   "titel": "Mauerwerk Waschmaschine HL400 Anbindung unten",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WMHL404-1MEKO",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 140.5,
+    "18-20": 150.2
+   },
+   "titel": "Mauerwerk Waschmaschine HL404.1 Anbindung oben",
+   "anhang": ""
+  },
+  {
+   "basis": "WMHL404-1MEKU",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 140.5,
+    "18-20": 150.2
+   },
+   "titel": "Mauerwerk Waschmaschine HL404.1 Anbindung unten",
+   "anhang": ""
+  },
+  {
+   "basis": "WMHL404-1TEKO",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 147.8,
+    "18-20": 158.1
+   },
+   "titel": "Trockenbau Waschmaschine HL404.1 Anbindung oben",
+   "anhang": ""
+  },
+  {
+   "basis": "WMHL404-1TEKU",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 147.8,
+    "18-20": 158.1
+   },
+   "titel": "Trockenbau Waschmaschine HL404.1 Anbindung unten",
+   "anhang": ""
+  },
+  {
+   "basis": "WMHL405MDKO",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 200.7,
+    "18-20": 214.6
+   },
+   "titel": "Mauerwerk Waschmaschine HL405, Doppelwandscheibe Anbindung oben",
+   "anhang": ""
+  },
+  {
+   "basis": "WMHL405MDKU",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 200.7,
+    "18-20": 214.6
+   },
+   "titel": "Mauerwerk Waschmaschine HL405, Doppelwandscheibe Anbindung unten",
+   "anhang": ""
+  },
+  {
+   "basis": "WMHL405MEKO",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 135.2,
+    "18-20": 144.5
+   },
+   "titel": "Mauerwerk Waschmaschine HL405 Anbindung oben",
+   "anhang": ""
+  },
+  {
+   "basis": "WMHL405MEKU",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 135.2,
+    "18-20": 144.5
+   },
+   "titel": "Mauerwerk Waschmaschine HL405 Anbindung unten",
+   "anhang": ""
+  },
+  {
+   "basis": "WMHL405TDKO",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 211.2,
+    "18-20": 225.9
+   },
+   "titel": "Trockenbau Waschmaschine HL405, Doppelwandscheibe Anbindung oben",
+   "anhang": ""
+  },
+  {
+   "basis": "WMHL405TDKU",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 211.2,
+    "18-20": 225.9
+   },
+   "titel": "Trockenbau Waschmaschine HL405, Doppelwandscheibe Anbindung unten",
+   "anhang": ""
+  },
+  {
+   "basis": "WMHL405TEKO",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 142.2,
+    "18-20": 152.1
+   },
+   "titel": "Trockenbau Waschmaschine HL405 Anbindung oben",
+   "anhang": ""
+  },
+  {
+   "basis": "WMHL405TEKU",
+   "kategorie": "Waschmaschine",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 142.2,
+    "18-20": 152.1
+   },
+   "titel": "Trockenbau Waschmaschine HL405 Anbindung unten",
+   "anhang": ""
+  },
+  {
+   "basis": "HWBHDKPKSBO",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 192.6,
+    "18-20": 206.0
+   },
+   "titel": "Hybrid Handwaschbecken, Doppelwandscheibe für Kaltwasser Anbindung oben",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "HWBHDKPKSBU",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 192.6,
+    "18-20": 206.0
+   },
+   "titel": "Hybrid Handwaschbecken, Doppelwandscheibe für Kaltwasser Anbindung unten",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "HWBHEKPKSBO",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 107.0,
+    "18-20": 114.4
+   },
+   "titel": "Hybrid Handwaschbecken, nur Kaltwasser Anbindung oben",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "HWBHEKPKSBU",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 107.0,
+    "18-20": 114.4
+   },
+   "titel": "Hybrid Handwaschbecken, nur Kaltwasser Anbindung unten",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "HWBMDKPKSBO",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 159.7,
+    "18-20": 170.8
+   },
+   "titel": "Mauerwerk Handwaschbecken, Doppelwandscheibe für Kaltwasser Anbindung oben",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "HWBMDKPKSBU",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 159.7,
+    "18-20": 170.8
+   },
+   "titel": "Mauerwerk Handwaschbecken, Doppelwandscheibe für Kaltwasser Anbindung unten",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "HWBMEKPKSBO",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 101.7,
+    "18-20": 108.8
+   },
+   "titel": "Mauerwerk Handwaschbecken, nur Kaltwasser Anbindung oben",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "HWBMEKPKSBU",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 101.7,
+    "18-20": 108.8
+   },
+   "titel": "Mauerwerk Handwaschbecken, nur Kaltwasser Anbindung unten",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "OTMEKEWPKB50U",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 204.3,
+    "18-20": 204.3
+   },
+   "titel": "Mauerwerk Waschtisch für Obertischarmatur Anbindung unten",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "OTTEKEWPKB50U",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 215.0,
+    "18-20": 229.9
+   },
+   "titel": "Trockenbau Waschtisch für Obertischarmatur Anbindung unten",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WTBMEKEWOA22",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 160.7,
+    "18-20": 171.8
+   },
+   "titel": "Mauerwerk Waschtisch behindertengerecht, 22 cm Mittelabstand Anbindung oben",
+   "anhang": ""
+  },
+  {
+   "basis": "WTBMEKEWUA22",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 160.7,
+    "18-20": 171.8
+   },
+   "titel": "Mauerwerk Waschtisch behindertengerecht, 22 cm Mittelabstand Anbindung unten",
+   "anhang": ""
+  },
+  {
+   "basis": "WTBTEKEWOA22",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 178.5,
+    "18-20": 190.9
+   },
+   "titel": "Trockenbau Waschtisch behindertengerecht, 22 cm Mittelabstand Anbindung oben",
+   "anhang": ""
+  },
+  {
+   "basis": "WTBTEKEWUA22",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 178.5,
+    "18-20": 190.9
+   },
+   "titel": "Trockenbau Waschtisch behindertengerecht, 22 cm Mittelabstand Anbindung unten",
+   "anhang": ""
+  },
+  {
+   "basis": "WTHDKDWPKSBOA15",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 224.6,
+    "18-20": 240.2
+   },
+   "titel": "Hybrid Waschtisch, Doppelwandscheibe für Kalt- und Warmwasser, 15 cm Mittelabstand Anbindung oben",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WTHDKDWPKSBOA8",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 224.6,
+    "18-20": 240.2
+   },
+   "titel": "Hybrid Waschtisch, Doppelwandscheibe für Kalt- und Warmwasser, 8 cm Mittelabstand Anbindung oben",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WTHDKDWPKSBUA15",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 224.6,
+    "18-20": 240.2
+   },
+   "titel": "Hybrid Waschtisch, Doppelwandscheibe für Kalt- und Warmwasser, 15 cm Mittelabstand Anbindung unten",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WTHDKDWPKSBUA8",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 224.6,
+    "18-20": 240.2
+   },
+   "titel": "Hybrid Waschtisch, Doppelwandscheibe für Kalt- und Warmwasser, 8 cm Mittelabstand Anbindung unten",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WTHEKEWPKSBOA15",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 141.5,
+    "18-20": 151.3
+   },
+   "titel": "Hybrid Waschtisch, 15 cm Mittelabstand Anbindung oben",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WTHEKEWPKSBOA8",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 141.5,
+    "18-20": 151.3
+   },
+   "titel": "Hybrid Waschtisch, 8 cm Mittelabstand Anbindung oben",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WTHEKEWPKSBUA15",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 141.5,
+    "18-20": 151.3
+   },
+   "titel": "Hybrid Waschtisch, 15 cm Mittelabstand Anbindung unten",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WTHEKEWPKSBUA8",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 141.5,
+    "18-20": 151.3
+   },
+   "titel": "Hybrid Waschtisch, 8 cm Mittelabstand Anbindung unten",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WTMDKDWPKSBOA15",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 213.4,
+    "18-20": 228.3
+   },
+   "titel": "Mauerwerk Waschtisch, Doppelwandscheibe für Kalt- und Warmwasser, 15 cm Mittelabstand Anbindung oben",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WTMDKDWPKSBOA8",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 213.4,
+    "18-20": 228.3
+   },
+   "titel": "Mauerwerk Waschtisch, Doppelwandscheibe für Kalt- und Warmwasser, 8 cm Mittelabstand Anbindung oben",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WTMDKDWPKSBUA15",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 213.4,
+    "18-20": 228.3
+   },
+   "titel": "Mauerwerk Waschtisch, Doppelwandscheibe für Kalt- und Warmwasser, 15 cm Mittelabstand Anbindung unten",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WTMDKDWPKSBUA8",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 213.4,
+    "18-20": 228.3
+   },
+   "titel": "Mauerwerk Waschtisch, Doppelwandscheibe für Kalt- und Warmwasser, 8 cm Mittelabstand Anbindung unten",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WTMEKEWPKSBOA15",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 134.5,
+    "18-20": 143.8
+   },
+   "titel": "Mauerwerk Waschtisch, 15 cm Mittelabstand Anbindung oben",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WTMEKEWPKSBOA8",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 134.5,
+    "18-20": 143.8
+   },
+   "titel": "Mauerwerk Waschtisch, 8 cm Mittelabstand Anbindung oben",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WTMEKEWPKSBUA15",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 134.5,
+    "18-20": 143.8
+   },
+   "titel": "Mauerwerk Waschtisch, 15 cm Mittelabstand Anbindung unten",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WTMEKEWPKSBUA8",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 134.5,
+    "18-20": 143.8
+   },
+   "titel": "Mauerwerk Waschtisch, 8 cm Mittelabstand Anbindung unten",
+   "anhang": "Spritzwasserhülse"
+  },
+  {
+   "basis": "WTUPABWTPKSB",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "ohne",
+   "preise": {
+    "-": 58.8
+   },
+   "titel": "Trockenbau Waschtisch UP-Armatur, nur Abwasser",
+   "anhang": "",
+   "neu": true
+  },
+  {
+   "basis": "WTUPHG13622180MEKEWO",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 540.5,
+    "18-20": 572.8
+   },
+   "titel": "Mauerwerk Waschtisch UP-Armatur Anbindung oben Hans GROHE (13622180)",
+   "anhang": ""
+  },
+  {
+   "basis": "WTUPHG13622180MEKEWU",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 540.5,
+    "18-20": 572.8
+   },
+   "titel": "Mauerwerk Waschtisch UP-Armatur Anbindung unten Hans GROHE (13622180)",
+   "anhang": ""
+  },
+  {
+   "basis": "WTUPHG13622180TEKEWO",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 568.8,
+    "18-20": 602.9
+   },
+   "titel": "Trockenbau Waschtisch UP-Armatur Anbindung oben Hans GROHE (13622180)",
+   "anhang": ""
+  },
+  {
+   "basis": "WTUPHG13622180TEKEWU",
+   "kategorie": "Waschtisch",
+   "rohrzusatz": "einfach",
+   "preise": {
+    "15-17": 568.8,
+    "18-20": 602.9
+   },
+   "titel": "Trockenbau Waschtisch UP-Armatur Anbindung unten Hans GROHE (13622180)",
+   "anhang": ""
+  }
+ ],
+ "zubehoer": [
+  {
+   "artikelnummer": "211111",
+   "titel": "Elektrospeicher-Befestigungstraverse (2 Stück)",
+   "kategorie": "Speicher",
+   "preis": 81.8
+  },
+  {
+   "artikelnummer": "211112",
+   "titel": "Waschtisch-Befestigungsplatte",
+   "kategorie": "Waschtisch",
+   "preis": 37.4
+  },
+  {
+   "artikelnummer": "211114",
+   "titel": "Waschtisch-Befestigungstraverse",
+   "kategorie": "Waschtisch",
+   "preis": 26.9
+  },
+  {
+   "artikelnummer": "211110",
+   "titel": "Abflussführung, L=48cm",
+   "kategorie": "Zubehör",
+   "preis": 24.9
+  },
+  {
+   "artikelnummer": "211113",
+   "titel": "Befestigungsplatte Gastherme",
+   "kategorie": "Zubehör",
+   "preis": 60.5
+  },
+  {
+   "artikelnummer": "211115",
+   "titel": "Befestigungszange",
+   "kategorie": "Zubehör",
+   "preis": 131.8
+  },
+  {
+   "artikelnummer": "211116",
+   "titel": "Montagelehre",
+   "kategorie": "Zubehör",
+   "preis": 71.8
+  }
+ ]
+}

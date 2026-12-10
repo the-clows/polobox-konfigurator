@@ -1,0 +1,37 @@
+name: Lockfile aktualisieren
+
+# Erzeugt bzw. aktualisiert pnpm-lock.yaml auf Arbeits-Branches und committet es
+# zurück, wenn sich Abhängigkeiten geändert haben. (Die Entwicklungsumgebung von
+# Claude hat keinen Zugriff auf die Paket-Registry.)
+on:
+  push:
+    branches-ignore: [main]
+    paths:
+      - "**/package.json"
+      - pnpm-workspace.yaml
+      - .github/workflows/lockfile.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  lockfile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: pnpm install --lockfile-only --no-frozen-lockfile
+      - name: Commit, falls geändert
+        run: |
+          if git diff --quiet -- pnpm-lock.yaml && git ls-files --error-unmatch pnpm-lock.yaml >/dev/null 2>&1; then
+            echo "Lockfile unverändert."; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pnpm-lock.yaml
+          git commit -m "build: pnpm-lock.yaml aktualisiert"
+          git push

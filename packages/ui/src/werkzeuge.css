@@ -1,0 +1,75 @@
+/* Werkzeug-Bausteine (Eingabe, Ergebnis, Kennwerte, Auswahl-Chips, Zähler, Trefferliste) – gemeinsam für Web-App und PC-Anwendung */
+.wz { display: grid; gap: 16px; align-items: start; }
+@media (min-width: 960px) {
+  .wz { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }
+  .wz-ergebnis { position: sticky; top: 88px; }
+}
+.wz-eingabe { display: flex; flex-direction: column; gap: 18px; padding: 16px; }
+.wz-2 { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); }
+.wz-wahl { border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.wz-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.wz-chip { position: relative; display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid var(--color-border); background: var(--color-surface); font-size: var(--text-sm); font-weight: 500; cursor: pointer; }
+.wz-chip input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.wz-chip:has(input:checked) { background: var(--color-action); border-color: var(--color-action); color: var(--color-action-text); }
+.wz-chip:has(input:focus-visible) { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.wz-liste { display: flex; flex-direction: column; gap: 4px; }
+.wz-option { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border-radius: var(--radius); border: 1px solid transparent; cursor: pointer; }
+.wz-option:has(input:checked) { border-color: var(--color-action); background: var(--color-action-soft); }
+.wz-option input { margin-top: 3px; accent-color: var(--color-action); }
+.wz-zahl { display: flex; align-items: center; gap: 8px; }
+.wz-zahl .ui-input { flex: 1; min-width: 0; }
+.wz-einheit { color: var(--color-text-muted); min-width: 2.5em; }
+.wz-zaehler-liste { display: grid; gap: 2px; }
+.wz-zaehler { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px solid var(--color-border); }
+.wz-zaehler[data-aktiv] .wz-zaehler-text { font-weight: 600; }
+.wz-zaehler-text { flex: 1; min-width: 0; font-size: var(--text-sm); }
+.wz-zaehler-ctrl { display: flex; align-items: center; gap: 4px; flex: none; }
+.wz-zaehler-ctrl .ui-input { width: 3.2em; text-align: center; padding-left: 4px; padding-right: 4px; -moz-appearance: textfield; }
+.wz-zaehler-ctrl .ui-input::-webkit-inner-spin-button { display: none; }
+.wz-zaehler-ctrl .ui-icon-button { width: 40px; height: 40px; font-size: 1.25rem; line-height: 1; }
+
+.wz-ergebnis { display: flex; flex-direction: column; gap: 14px; padding: 16px; }
+.wz-ergebnis-titel { margin: 0; font-size: var(--text-base, 1rem); color: var(--color-text-muted); font-weight: 600; }
+.wz-kennwerte { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); }
+.wz-kennwert { display: flex; flex-direction: column; gap: 2px; }
+.wz-kennwert-wert { font-size: clamp(1.75rem, 1.4rem + 1.4vw, 2.4rem); line-height: 1.05; font-weight: 600; letter-spacing: -0.015em; color: var(--color-brand); font-variant-numeric: tabular-nums; }
+.wz-kennwert-label { font-size: var(--text-sm); }
+.wz-formel { margin: 0; font-variant-numeric: tabular-nums; }
+.wz-empfehlung { border-left: 4px solid var(--color-action); background: var(--color-action-soft); padding: 12px 14px; border-radius: var(--radius); }
+.wz-empfehlung[data-stufe="keine"] { border-color: var(--status-success); background: var(--status-success-soft); }
+.wz-empfehlung[data-stufe="fachplanung"] { border-color: var(--status-warning); background: var(--status-warning-soft); }
+.wz-empfehlung h3 { margin: 0 0 6px; font-size: var(--text-base, 1rem); }
+.wz-empfehlung ul { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 4px; }
+.wz-block { display: flex; flex-direction: column; gap: 8px; }
+.wz-block h3 { margin: 0; font-size: var(--text-base, 1rem); }
+.wz-zeilen { display: grid; gap: 6px; }
+.wz-zeilen > div { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 12px; align-items: baseline; padding: 8px 0; border-bottom: 1px solid var(--color-border); }
+.wz-zeilen strong { font-size: 1.25rem; color: var(--color-brand); }
+.wz-zeilen .ui-small { grid-column: 1 / -1; }
+.wz-tabelle { font-variant-numeric: tabular-nums; }
+.wz-hinweise { margin: 0; padding-left: 1.2em; color: var(--color-text-muted); display: flex; flex-direction: column; gap: 4px; }
+.wz-grundlage { border-top: 1px solid var(--color-border); padding-top: 10px; }
+.wz-grundlage p, .wz-grundlage ul { margin: 0 0 6px; }
+.wz-grundlage ul { padding-left: 1.2em; }
+.wz-link { background: none; border: 0; padding: 0; font: inherit; color: var(--color-action); text-decoration: underline; cursor: pointer; text-align: left; }
+
+/* Auswahl-Chips: gerundet wie alle Elemente (Radius --cut) */
+.wz-chip { border-radius: var(--cut); }
+.wz-chip:has(input:focus-visible) { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+/* POLO-BOX Konfigurator */
+.wz-schritt { display: inline-grid; place-items: center; width: 1.6em; height: 1.6em; margin-right: 4px; border-radius: 999px; background: var(--color-action-soft); color: var(--color-action); font-size: var(--text-xs, .75rem); font-weight: 700; }
+.wz-wahl[data-offen] .wz-schritt, .wz-feld[data-offen] .wz-schritt { background: var(--color-action); color: var(--color-action-text); }
+.wz-anzahl { margin-left: 4px; font-size: var(--text-xs, .75rem); opacity: .7; font-variant-numeric: tabular-nums; }
+.wz-treffer { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: max-content minmax(0, 1fr); column-gap: 12px; font-size: var(--text-sm); line-height: 1.4; container-type: inline-size; }
+/* Feste Zeilenhöhe für zwei Textzeilen – gleich hoch, ob die Bezeichnung ein- oder zweizeilig ist */
+.wz-treffer li { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; align-items: start; box-sizing: border-box; height: calc(2.8em + 13px); padding: 6px 0; border-bottom: 1px solid var(--color-border); }
+.wz-treffer li > :last-child { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; }
+/* Schmal (Handy): Matchcode oben, Bezeichnung einzeilig darunter – gleiche Zeilenhöhe */
+@container (max-width: 440px) {
+  .wz-treffer li { grid-template-columns: minmax(0, 1fr); }
+  .wz-treffer li > :last-child { -webkit-line-clamp: 1; line-clamp: 1; color: var(--color-text-muted); }
+}
+.wz-treffer-nr { white-space: nowrap; font-variant-numeric: tabular-nums; font-weight: 600; color: var(--color-brand); }
+.wz-feld .ui-select:disabled { opacity: 1; color: var(--color-text-muted); background: var(--color-surface-muted); }
+.wz-projekt { border-top: 1px solid var(--color-border); padding-top: 14px; }
+.wz-projekt h3 { margin: 0 0 8px; font-size: var(--text-base, 1rem); }

@@ -1,0 +1,92 @@
+name: PC-Anwendung – Windows-Installer
+
+# Baut den Installer der PC-Anwendung (POLO-BOX Sales-Desk) auf Windows und prüft die App dort:
+# Selbsttest der entpackten App, stille Installation ins Benutzerprofil, Selbsttest der installierten App.
+# Nur bei Änderungen an der PC-Anwendung oder ihren Paketen bzw. per Knopfdruck (spart Actions-Minuten).
+on:
+  pull_request:
+    paths:
+      - apps/desktop/**
+      - packages/polobox-ui/**
+      - packages/domain/**
+      - packages/ui/**
+      - data/polobox/**
+      - .github/workflows/pc-anwendung.yml
+  push:
+    branches: [main]
+    paths:
+      - apps/desktop/**
+      - packages/polobox-ui/**
+      - packages/domain/**
+      - packages/ui/**
+      - data/polobox/**
+      - .github/workflows/pc-anwendung.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pc-anwendung-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  windows:
+    name: Installer bauen und auf Windows prüfen
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+
+      - name: Typprüfung und Tests (Datenbank verschlüsselt, Sortiment 2027)
+        run: |
+          pnpm --filter @poloplast/desktop typecheck
+          pnpm --filter @poloplast/desktop test
+
+      - name: Installer bauen
+        run: pnpm --filter @poloplast/desktop paket
+
+      - name: Selbsttest – entpackte App
+        shell: pwsh
+        run: |
+          $exe = Get-ChildItem apps/desktop/release/out/win-unpacked -Filter "*.exe" | Where-Object Name -like "POLO-BOX*" | Select-Object -First 1
+          $bericht = Join-Path $env:RUNNER_TEMP "selbsttest-1.json"
+          $p = Start-Process -FilePath $exe.FullName -ArgumentList "--selbsttest=$bericht" -PassThru
+          if (-not $p.WaitForExit(180000)) { $p.Kill(); throw "Zeitüberschreitung" }
+          Get-Content $bericht
+          if ($p.ExitCode -ne 0) { throw "Selbsttest fehlgeschlagen ($($p.ExitCode))" }
+
+      - name: Installieren (still, ohne Adminrechte) und installierte App prüfen
+        shell: pwsh
+        run: |
+          $setup = Get-ChildItem apps/desktop/release/out -Filter "POLO-BOX-Sales-Desk-Setup-*.exe" | Select-Object -First 1
+          "Installer: $($setup.Name) – $([math]::Round($setup.Length / 1MB, 1)) MB"
+          $i = Start-Process -FilePath $setup.FullName -ArgumentList "/S" -PassThru -Wait
+          if ($i.ExitCode -ne 0) { throw "Installation fehlgeschlagen ($($i.ExitCode))" }
+          $exe = Get-ChildItem "$env:LOCALAPPDATA\Programs" -Recurse -Filter "POLO-BOX Sales-Desk.exe" | Select-Object -First 1
+          if (-not $exe) { throw "installierte App nicht gefunden" }
+          "Installiert: $($exe.FullName)"
+          if (-not (Get-ChildItem "$env:APPDATA\Microsoft\Windows\Start Menu\Programs" -Recurse -Filter "POLO-BOX Sales-Desk.lnk")) { throw "kein Startmenü-Eintrag" }
+          # zweiter Start: vorhandene Datenbank mit dem DPAPI-geschützten Schlüssel wieder öffnen
+          $bericht = Join-Path $env:RUNNER_TEMP "selbsttest-2.json"
+          $p = Start-Process -FilePath $exe.FullName -ArgumentList "--selbsttest=$bericht" -PassThru
+          if (-not $p.WaitForExit(180000)) { $p.Kill(); throw "Zeitüberschreitung" }
+          Get-Content $bericht
+          if ($p.ExitCode -ne 0) { throw "Selbsttest fehlgeschlagen ($($p.ExitCode))" }
+          $db = Get-Item "$env:APPDATA\POLO-BOX Sales-Desk\polobox.db"
+          $kopf = [System.Text.Encoding]::ASCII.GetString([System.IO.File]::ReadAllBytes($db.FullName)[0..14])
+          if ($kopf -eq "SQLite format 3") { throw "Datenbank ist nicht verschlüsselt" }
+          "Datenbank verschlüsselt: $($db.FullName)"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: POLO-BOX-Sales-Desk-Setup
+          path: apps/desktop/release/out/POLO-BOX-Sales-Desk-Setup-*.exe
+          retention-days: 90
+          if-no-files-found: error

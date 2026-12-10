@@ -1,0 +1,149 @@
+/*
+ * Poloplast Designsystem – Tokens (07-designsystem.md)
+ * Markenblau aus dem Logo gemessen (#015693). Übrige Basis-Tokens bleiben
+ * vorläufig, bis die vollständigen CI-Vorgaben vorliegen.
+ * Komponenten verwenden ausschließlich die semantischen Tokens (--color-*).
+ * Basis-Tokens können zur Laufzeit aus branding_settings überschrieben werden.
+ */
+
+:root {
+  /* ---------- Basis-Tokens (Platzhalter) ---------- */
+  --brand-primary: #015693;        /* Logo */
+  --brand-primary-strong: #013e6b;
+  --brand-primary-soft: #e5eef5;   /* Wasserblau – Flächen */
+  --brand-secondary: #6e7c87;
+  --brand-accent: #f0a500;
+  --font-sans: var(--font-outfit, system-ui), system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --radius: 6px;
+
+  /* ---------- Neutrale Skala ---------- */
+  --neutral-0: #ffffff;
+  --neutral-50: #f6f7f8;
+  --neutral-100: #eceef0;
+  --neutral-200: #d9dde1;
+  --neutral-400: #9aa3ab;
+  --neutral-600: #5a646d;
+  --neutral-800: #2a3138;
+  --neutral-900: #161b20;
+
+  /* ---------- Statusfarben (fest, kontrastgeprüft, CI-unabhängig) ---------- */
+  --status-success: #1d7a3e;
+  --status-success-soft: #e7f4ec;
+  --status-info: #1f5fa8;
+  --status-info-soft: #e8f0fa;
+  --status-warning: #8a5a00;
+  --status-warning-soft: #fdf3e0;
+  --status-danger: #b42318;
+  --status-danger-soft: #fdecea;
+
+  /* ---------- Semantische Tokens ---------- */
+  --color-bg: var(--neutral-50);
+  --color-surface: var(--neutral-0);
+  --color-surface-muted: var(--neutral-100);
+  --color-border: var(--neutral-200);
+  --color-text: var(--neutral-900);
+  --color-text-muted: var(--neutral-600);
+  --color-action: var(--brand-primary);
+  --color-action-hover: var(--brand-primary-strong);
+  --color-action-text: #ffffff;
+  --color-action-soft: var(--brand-primary-soft);
+  --color-focus: var(--brand-accent);
+  --color-brand: var(--brand-primary);     /* Logo, Ringe */
+  --color-brand-surface: var(--brand-primary-soft);
+  --color-ring: var(--brand-primary);      /* O-Motiv */
+  --color-demo-bg: #fff4d6;
+  --color-demo-text: #5c3d00;
+
+  /* ---------- Typografie (1,2er-Skala) & Raster ---------- */
+  --text-xs: 0.75rem;   /* 12 */
+  --text-sm: 0.875rem;  /* 14 */
+  --text-md: 1rem;      /* 16 */
+  --text-lg: 1.1875rem; /* 19 */
+  --text-xl: 1.4375rem; /* 23 */
+  --text-2xl: 1.75rem;  /* 28 */
+  --text-3xl: 2.0625rem;/* 33 */
+  --space: 4px;
+  --touch-target: 44px;
+
+  /* ---------- Glas & Fase (Kacheln, Schaltflächen, Felder) ---------- */
+  --glass-bg: rgb(255 255 255 / 0.66);
+  --glass-bg-strong: rgb(255 255 255 / 0.86);
+  --glass-edge: rgb(1 86 147 / 0.16);
+  --glass-action: rgb(1 86 147 / 0.92);
+  --glass-blur: 14px;
+  --cut: 7px;            /* Eckenradius aller Flächen und Bedienelemente (früher Fase) */
+
+  /* ---------- Komponenten-Tokens ---------- */
+  --button-radius: var(--radius);
+  --card-radius: calc(var(--radius) * 1.5);
+}
+
+/* Dunkelmodus: automatisch nach Systemeinstellung, außer der Benutzer hat
+   im Profil „hell“ gewählt (data-theme="light"); oder ausdrücklich dunkel. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --color-bg: #0f1418;
+    --color-surface: #161d23;
+    --color-surface-muted: #1f2830;
+    --color-border: #2d3842;
+    --color-text: #eef1f4;
+    --color-text-muted: #a6b0ba;
+    --color-action: #5aa2e0;
+    --color-action-hover: #86bdec;
+    --color-action-text: #0b1218;
+    --color-action-soft: #17324a;
+    --color-brand: #e8f0f7;
+    --color-brand-surface: #142838;
+    --color-ring: #2f78bd;
+    --color-demo-bg: #3d2e05;
+    --color-demo-text: #ffe2a3;
+    --status-success-soft: #12301f;
+    --status-info-soft: #13283f;
+    --status-warning-soft: #33260a;
+    --status-danger-soft: #3a1714;
+    --status-success: #6fd394;
+    --status-info: #8ab9f0;
+    --status-warning: #f3c463;
+    --status-danger: #f39a90;
+    --glass-bg: rgb(22 29 35 / 0.62);
+    --glass-bg-strong: rgb(22 29 35 / 0.82);
+    --glass-edge: rgb(255 255 255 / 0.14);
+    --glass-action: rgb(90 162 224 / 0.92);
+  }
+}
+
+:root[data-theme="dark"] {
+  --color-bg: #0f1418;
+  --color-surface: #161d23;
+  --color-surface-muted: #1f2830;
+  --color-border: #2d3842;
+  --color-text: #eef1f4;
+  --color-text-muted: #a6b0ba;
+  --color-action: #5aa2e0;
+  --color-action-hover: #86bdec;
+  --color-action-text: #0b1218;
+  --color-action-soft: #17324a;
+  --color-brand: #e8f0f7;
+  --color-brand-surface: #142838;
+  --color-ring: #2f78bd;
+  --color-demo-bg: #3d2e05;
+  --color-demo-text: #ffe2a3;
+  --status-success-soft: #12301f;
+  --status-info-soft: #13283f;
+  --status-warning-soft: #33260a;
+  --status-danger-soft: #3a1714;
+  --status-success: #6fd394;
+  --status-info: #8ab9f0;
+  --status-warning: #f3c463;
+  --status-danger: #f39a90;
+  --glass-bg: rgb(22 29 35 / 0.62);
+  --glass-bg-strong: rgb(22 29 35 / 0.82);
+  --glass-edge: rgb(255 255 255 / 0.14);
+  --glass-action: rgb(90 162 224 / 0.92);
+}
+:root[data-theme="dark"] { color-scheme: dark; }
+:root[data-theme="light"] { color-scheme: light; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

@@ -1,0 +1,164 @@
+/* Komponenten-Styles. Nur semantische Tokens verwenden. */
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--text-md);
+  line-height: 1.5;
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+a { color: var(--color-action); }
+a:hover { color: var(--color-action-hover); }
+:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
+h1, h2, h3 { line-height: 1.2; margin: 0 0 calc(var(--space) * 3); }
+h1 { font-size: var(--text-2xl); }
+h2 { font-size: var(--text-xl); }
+h3 { font-size: var(--text-lg); }
+p { margin: 0 0 calc(var(--space) * 3); }
+
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.skip-link { position: absolute; left: -9999px; top: 0; z-index: 100; background: var(--color-surface); padding: 8px 12px; }
+.skip-link:focus { left: 8px; top: 8px; }
+
+/* ---------- Layout-Hilfen ---------- */
+.ui-container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 16px; }
+.ui-stack { display: flex; flex-direction: column; gap: calc(var(--space) * 4); }
+.ui-stack-sm { display: flex; flex-direction: column; gap: calc(var(--space) * 2); }
+.ui-row { display: flex; flex-wrap: wrap; gap: calc(var(--space) * 3); align-items: center; }
+.ui-grid { display: grid; gap: calc(var(--space) * 4); grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+.ui-muted { color: var(--color-text-muted); }
+.ui-small { font-size: var(--text-sm); }
+
+/* ---------- Button ---------- */
+.ui-button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: var(--touch-target); padding: 0 18px;
+  border: 1px solid transparent; border-radius: var(--button-radius);
+  font: inherit; font-weight: 600; text-decoration: none; cursor: pointer;
+  background: var(--color-action); color: var(--color-action-text);
+}
+.ui-button:hover { background: var(--color-action-hover); color: var(--color-action-text); }
+.ui-button[data-variant="secondary"] { background: var(--color-surface); color: var(--color-action); border-color: var(--color-border); }
+.ui-button[data-variant="secondary"]:hover { background: var(--color-action-soft); }
+.ui-button[data-variant="ghost"] { background: transparent; color: var(--color-action); }
+.ui-button[data-variant="danger"] { background: var(--status-danger); color: #fff; }
+.ui-button:disabled, .ui-button[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; }
+.ui-button[data-block] { width: 100%; }
+
+/* ---------- Card ---------- */
+.ui-card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--card-radius); padding: 20px; }
+.ui-card > :last-child { margin-bottom: 0; }
+a.ui-card { display: block; color: inherit; text-decoration: none; }
+a.ui-card:hover { border-color: var(--color-action); }
+
+/* ---------- Formulare ---------- */
+.ui-field { display: flex; flex-direction: column; gap: 6px; }
+.ui-label { font-weight: 600; font-size: var(--text-sm); }
+.ui-hint { font-size: var(--text-sm); color: var(--color-text-muted); }
+.ui-input, .ui-select, .ui-textarea {
+  min-height: var(--touch-target); padding: 8px 12px; font: inherit; color: var(--color-text);
+  background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius); width: 100%;
+}
+.ui-textarea { min-height: 120px; resize: vertical; }
+.ui-input[aria-invalid="true"], .ui-select[aria-invalid="true"] { border-color: var(--status-danger); }
+.ui-field-error { color: var(--status-danger); font-size: var(--text-sm); }
+.ui-field-error::before { content: "Fehler: "; font-weight: 600; }
+.ui-check { display: flex; gap: 10px; align-items: flex-start; min-height: var(--touch-target); }
+.ui-check input { width: 20px; height: 20px; margin-top: 2px; flex: none; }
+fieldset.ui-fieldset { border: 1px solid var(--color-border); border-radius: var(--radius); padding: 12px 16px; margin: 0; }
+fieldset.ui-fieldset legend { font-weight: 600; font-size: var(--text-sm); padding: 0 4px; }
+
+/* ---------- Alert / Badge ---------- */
+.ui-alert { border-radius: var(--radius); padding: 12px 16px; border-left: 4px solid; }
+.ui-alert[data-tone="info"] { background: var(--status-info-soft); border-color: var(--status-info); }
+.ui-alert[data-tone="success"] { background: var(--status-success-soft); border-color: var(--status-success); }
+.ui-alert[data-tone="warning"] { background: var(--status-warning-soft); border-color: var(--status-warning); }
+.ui-alert[data-tone="danger"] { background: var(--status-danger-soft); border-color: var(--status-danger); }
+.ui-alert strong { display: block; }
+
+.ui-badge { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: 999px; font-size: var(--text-xs); font-weight: 600; background: var(--color-surface-muted); color: var(--color-text); }
+.ui-badge[data-tone="success"] { background: var(--status-success-soft); color: var(--status-success); }
+.ui-badge[data-tone="warning"] { background: var(--status-warning-soft); color: var(--status-warning); }
+.ui-badge[data-tone="danger"]  { background: var(--status-danger-soft); color: var(--status-danger); }
+.ui-badge[data-tone="info"]    { background: var(--status-info-soft); color: var(--status-info); }
+
+/* ---------- Demo-Banner (Entscheidungsprotokoll, Regel 2) ---------- */
+.ui-demo-banner { background: var(--color-demo-bg); color: var(--color-demo-text); font-size: var(--text-sm); font-weight: 600; text-align: center; padding: 6px 16px; }
+
+/* ---------- Tabelle ---------- */
+.ui-table-wrap { overflow-x: auto; border: 1px solid var(--color-border); border-radius: var(--radius); background: var(--color-surface); }
+.ui-table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }
+.ui-table th, .ui-table td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--color-border); vertical-align: top; }
+.ui-table th { background: var(--color-surface-muted); font-weight: 600; }
+.ui-table tr:last-child td { border-bottom: 0; }
+
+/* ---------- Page header / Empty state ---------- */
+.ui-page-header { padding: 24px 0 16px; }
+.ui-page-header p { color: var(--color-text-muted); max-width: 70ch; }
+.ui-empty { text-align: center; padding: 40px 16px; border: 1px dashed var(--color-border); border-radius: var(--card-radius); color: var(--color-text-muted); }
+.ui-breadcrumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0; font-size: var(--text-sm); }
+.ui-breadcrumbs li + li::before { content: "›"; margin-right: 6px; color: var(--color-text-muted); }
+
+/* =====================================================================
+   Glas & Rundung – 2D, leicht durchscheinend. Alle Bedienelemente und
+   Flächen sind im Radius --cut gerundet (Entscheid 10.11.2026, ersetzt die Fase).
+   Die Klasse .ui-chamfer bleibt als Alias bestehen.
+   ===================================================================== */
+.ui-chamfer, .ui-button, .ui-input, .ui-select, .ui-textarea {
+  border-radius: var(--cut);
+}
+.ui-button:focus-visible, .ui-input:focus-visible, .ui-select:focus-visible, .ui-textarea:focus-visible, .ui-tile:focus-visible, .ui-chamfer:focus-visible {
+  outline: 3px solid var(--color-focus); outline-offset: 2px;
+}
+
+.ui-glass {
+  background: var(--glass-bg);
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.4);
+  backdrop-filter: blur(var(--glass-blur)) saturate(1.4);
+  border: 1px solid var(--glass-edge);
+}
+
+/* Flächen (Kacheln, Karten, Panels): gerundet, Radius = Fasengröße.
+   Bedienelemente (Schaltflächen, Felder) bleiben gefast. */
+.ui-tile, .ui-card, .ui-panel { border-radius: var(--cut); }
+.ui-tile { overflow: hidden; }
+
+/* Schaltflächen */
+.ui-button {
+  background: var(--glass-action); color: var(--color-action-text);
+  border: 1px solid rgb(255 255 255 / 0.18);
+  -webkit-backdrop-filter: blur(var(--glass-blur)); backdrop-filter: blur(var(--glass-blur));
+}
+.ui-button:hover { background: var(--color-action-hover); }
+.ui-button[data-variant="secondary"] { background: var(--glass-bg); color: var(--color-action); border-color: var(--glass-edge); }
+.ui-button[data-variant="secondary"]:hover { background: var(--glass-bg-strong); }
+.ui-button[data-variant="ghost"] { background: transparent; border-color: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.ui-button[data-variant="ghost"]:hover { background: var(--glass-bg); }
+.ui-button[data-variant="danger"] { background: var(--status-danger); border-color: transparent; }
+
+/* Felder */
+.ui-input, .ui-select, .ui-textarea {
+  background: var(--glass-bg-strong); border: 1px solid var(--glass-edge);
+  -webkit-backdrop-filter: blur(var(--glass-blur)); backdrop-filter: blur(var(--glass-blur));
+}
+.ui-input:hover, .ui-select:hover, .ui-textarea:hover { border-color: var(--color-action); }
+
+/* Karten */
+.ui-card { background: var(--glass-bg-strong); border-color: var(--glass-edge); }
+
+/* Icon-Schaltfläche (Lupe, Menü) */
+.ui-icon-button { display: inline-grid; place-items: center; width: var(--touch-target); height: var(--touch-target); padding: 0; }
+.ui-icon-button svg { width: 22px; height: 22px; }
+
+/* Schalter (z. B. Dunkelmodus) */
+.ui-switch { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: var(--touch-target); cursor: pointer; }
+.ui-switch input { appearance: none; -webkit-appearance: none; flex: none; width: 52px; height: 30px; margin: 0; position: relative; cursor: pointer;
+  background: var(--color-surface-muted); border: 1px solid var(--glass-edge); border-radius: var(--cut); transition: background .2s; }
+.ui-switch input::after { content: ""; position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; background: var(--color-surface);
+  border: 1px solid var(--glass-edge); border-radius: calc(var(--cut) - 3px); transition: transform .2s; }
+.ui-switch input:checked { background: var(--color-action); }
+.ui-switch input:checked::after { transform: translateX(22px); }
+.ui-switch input:focus-visible { outline: 3px solid var(--color-focus); outline-offset: 2px; }
