@@ -9,7 +9,7 @@ Prototyp, kein freigegebenes Produkt. Das Repository enthält ausschließlich de
 
 | Teil | Wo | Zugang für die Prüfung |
 | --- | --- | --- |
-| Online-Tool und Webapp | `apps/web` | `/pruefung` auf polobox-konfigurator.vercel.app, mit Kennwort |
+| Online-Tool und Webapp | `apps/web` | https://polobox-konfigurator-neu.vercel.app/pruefung, mit Kennwort |
 | Sales-Desk (Windows) | `apps/desktop` | Download über den Prüfzugang |
 | Gemeinsamer Konfigurator und Fachlogik | `packages/polobox-ui`, `packages/domain` | im Code |
 | Sortiment und Preisliste 2027 | `data/polobox` | im Code (vertraulich) |
