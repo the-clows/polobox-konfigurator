@@ -49,6 +49,9 @@ function schluessel(): string | null {
   return s && s.length >= 32 ? s : null;
 }
 
+/** Ist der Prüfzugang auf dem Server eingerichtet (Sitzungsschlüssel vorhanden)? */
+export const pruefzugangEingerichtet = () => schluessel() !== null;
+
 const signatur = (s: string, bis: number) => createHmac("sha256", s).update(`pruefer:${bis}`).digest("base64url");
 
 /** Wert des Sitzungs-Cookies nach erfolgreicher Anmeldung, oder null */

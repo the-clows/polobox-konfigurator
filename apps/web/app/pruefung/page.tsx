@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Logo } from "@/components/brand";
 import { hatPruefSitzung } from "@/lib/pruef-sitzung";
-import { PRUEFZUGANG_BIS, pruefzugangOffen } from "@/lib/zugang";
+import { PRUEFZUGANG_BIS, pruefzugangEingerichtet, pruefzugangOffen } from "@/lib/zugang";
 import { AbmeldenKnopf } from "./abmelden-knopf";
 import { anmelden } from "./aktionen";
 
@@ -15,7 +15,7 @@ const bis = new Intl.DateTimeFormat("de-AT", { dateStyle: "long", timeZone: "Eur
 export default async function Page({ searchParams }: { searchParams: Promise<{ fehler?: string }> }) {
   const offen = pruefzugangOffen();
   const angemeldet = offen && (await hatPruefSitzung());
-  const fehler = (await searchParams).fehler === "1";
+  const fehler = (await searchParams).fehler;
   return (
     <div className="pbs">
       <header className="pbs-kopf">
@@ -24,7 +24,9 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ f
       </header>
       <main className="pbs-inhalt ui-stack" style={{ maxWidth: 640 }}>
         <h1 style={{ margin: 0 }}>POLO-BOX Konfigurator – Prüfzugang</h1>
-        {!offen ? (
+        {offen && !pruefzugangEingerichtet() ? (
+          <p className="ui-alert" data-tone="info" style={{ margin: 0 }}>Der Prüfzugang ist auf dem Server noch nicht eingerichtet (Sitzungsschlüssel fehlt).</p>
+        ) : !offen ? (
           <p className="ui-alert" data-tone="info" style={{ margin: 0 }}>Der Prüfzugang ist am {bis} abgelaufen. Eine Verlängerung ist auf Anfrage möglich.</p>
         ) : angemeldet ? (
           <>
@@ -41,7 +43,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ f
             <div className="ui-field">
               <label className="ui-label" htmlFor="kennwort">Kennwort</label>
               <input className="ui-input" id="kennwort" name="kennwort" type="password" autoComplete="current-password" required minLength={8} maxLength={128} />
-              {fehler ? <p className="ui-field-error" role="alert" style={{ margin: 0 }}>Kennwort nicht korrekt.</p> : null}
+              {fehler === "1" ? <p className="ui-field-error" role="alert" style={{ margin: 0 }}>Kennwort nicht korrekt.</p> : null}
             </div>
             <div><button type="submit" className="ui-button" data-variant="primary">Anmelden</button></div>
           </form>
